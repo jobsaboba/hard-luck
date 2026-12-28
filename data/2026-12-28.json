@@ -1,110 +1,15 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T15:03:46+00:00",
+ "generated": "2026-12-28T15:11:53+00:00",
  "counts": {
-  "flagged": 5,
-  "races": 4,
+  "flagged": 3,
+  "races": 3,
   "hard_luck": 1,
   "soft_ride": 1,
-  "start": 3,
-  "video_reviewed": 2
+  "start": 1,
+  "video_reviewed": 1
  },
  "races": [
-  {
-   "time": "14:50",
-   "meeting": "Southwell",
-   "title": "AWC Finals Day At Newcastle 26th March Nursery",
-   "class": 4,
-   "distance": "1m 13y",
-   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1450",
-   "flagged": [
-    {
-     "number": 7,
-     "name": "Afif (FR)",
-     "trainer": "J & T Gosden",
-     "jockey": "Tyler Heard",
-     "forecast_price": "7/1",
-     "or": 69,
-     "weight": "8-11",
-     "score": 7.8,
-     "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "flags": [
-      {
-       "kind": "start",
-       "label": "slow/awkward start",
-       "points": 2.5
-      }
-     ],
-     "main_flag": "start",
-     "hard_luck": false,
-     "soft_ride": false,
-     "start": true,
-     "video_review": {
-      "early_position": "rear",
-      "late_trend": "closing",
-      "pace_change": "quickening",
-      "trouble": "slow_start",
-      "ride_style": "ridden_out",
-      "notes": "Slowly into stride and behind early, then stayed on late from rear to grab 3rd \u2014 late closing run confirmed. Positive is the strong finish from a slow start, not an interference story.",
-      "confidence": "medium",
-      "reviewed_at": "2026-12-28T12:38:57"
-     },
-     "prev_run": {
-      "date": "2026-12-14",
-      "course": "Lingfield",
-      "distance": "8F",
-      "position": 3,
-      "field_size": 7,
-      "beaten": "1\u00bd",
-      "sp": "2/1 JF",
-      "comment": "slowly into stride and outpaced, in rear, headway over 2f out, stayed on inside final furlong, nearest finish",
-      "race_title": "All-Weather Championships Nursery"
-     }
-    },
-    {
-     "number": 8,
-     "name": "Arlecchino's Moon",
-     "trainer": "M D I Usher",
-     "jockey": "L Morris",
-     "forecast_price": "12/1",
-     "or": 67,
-     "weight": "8-9",
-     "score": 6.25,
-     "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "flags": [
-      {
-       "kind": "start",
-       "label": "slow/awkward start",
-       "points": 2.5
-      }
-     ],
-     "main_flag": "start",
-     "hard_luck": false,
-     "soft_ride": false,
-     "start": true,
-     "video_review": null,
-     "prev_run": {
-      "date": "2026-11-18",
-      "course": "Kmp",
-      "distance": "8F",
-      "position": 2,
-      "field_size": 11,
-      "beaten": "1",
-      "sp": "14/1",
-      "comment": "slowly into stride towards rear, ridden over 2f out, switched left for clear run inside final furlong, headway towards finish, took second post",
-      "race_title": "Unibet's New VAR Goal Guarantee Nursery"
-     }
-    }
-   ]
-  },
   {
    "time": "16:30",
    "meeting": "Southwell",
