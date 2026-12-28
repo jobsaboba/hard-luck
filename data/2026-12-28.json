@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T17:20:26+00:00",
+ "generated": "2026-12-28T17:50:26+00:00",
  "counts": {
   "flagged": 11,
   "races": 5,
@@ -433,9 +433,9 @@
      "weight": "8-11",
      "score": 6.05,
      "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
+     "result_pos": 5,
+     "result_beaten": "\u00bd",
+     "result_sp": "50/1",
      "result_status": "",
      "flags": [
       {
@@ -482,9 +482,9 @@
      "weight": "9-3",
      "score": -0.65,
      "tier": "",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
+     "result_pos": 8,
+     "result_beaten": "nk",
+     "result_sp": "40/1",
      "result_status": "",
      "flags": [
       {
