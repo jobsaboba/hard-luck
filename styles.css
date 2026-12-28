@@ -88,6 +88,8 @@ button,input{font:inherit}
 .pnl{display:inline-flex;align-items:center;font-size:10.5px;font-weight:900;border-radius:7px;padding:1px 6px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);white-space:nowrap}
 .pnl.up{color:var(--green);border-color:var(--green-line);background:var(--green-bg)}
 .pnl.dn{color:#fecaca;border-color:rgba(248,113,113,.4);background:rgba(127,29,29,.35)}
+.ret{display:inline-flex;align-items:center;font-size:10.5px;font-weight:900;border-radius:7px;padding:1px 6px;border:1px solid var(--sky-line);background:var(--sky-bg);color:#bae6fd;white-space:nowrap}
+.ret.up{color:var(--green);border-color:var(--green-line);background:var(--green-bg)}
 
 .race{background:linear-gradient(180deg,var(--panel),rgba(11,20,36,.9));border:1px solid var(--line);border-radius:15px;margin-bottom:12px;overflow:hidden;box-shadow:0 8px 22px rgba(0,0,0,.16)}
 .race-head{padding:11px 13px 9px;border-bottom:1px solid rgba(148,180,220,.1);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}

@@ -122,16 +122,29 @@
     </div>`;
   }
 
+  function ppDetail(r) {
+    const pos = r && r.result_pos != null ? Number(r.result_pos) : NaN;
+    const mult = r && r.pp_mult != null ? Number(r.pp_mult) : null;
+    const bits = [];
+    if (Number.isFinite(pos) && pos > 0) bits.push(ordinal(pos));
+    if (mult != null) bits.push(mult.toFixed(2).replace(/0+$/, "").replace(/\.$/, "") + "× stake");
+    return bits.join(" · ");
+  }
+
   function renderRunnerCard(r) {
     const oddsVal = r.odds_used || r.forecast_price || "";
     const odds = oddsVal
       ? `<span class="odds" title="${esc((r.odds_source || "Card") + " odds")}">${esc(oddsVal)}</span>`
       : "";
     const stake = r.stake != null
-      ? `<span class="stake" title="Stake = 1% of the day's opening bank">${money(r.stake)}</span>`
+      ? `<span class="stake" title="Stake = 1% of the day's opening bank · single Position Payout stake">${money(r.stake)}</span>`
       : "";
+    const pp = ppDetail(r);
     const pnl = r.pnl != null
-      ? `<span class="pnl ${r.pnl > 0 ? "up" : r.pnl < 0 ? "dn" : ""}" title="Settled profit/loss">${r.pnl > 0 ? "+" : ""}${money(r.pnl)}</span>`
+      ? `<span class="pnl ${r.pnl > 0 ? "up" : r.pnl < 0 ? "dn" : ""}" title="${esc(pp ? "Position Payout · " + pp + " · profit/loss" : "Settled profit/loss")}">${r.pnl > 0 ? "+" : ""}${money(r.pnl)}</span>`
+      : "";
+    const ret = r.pp_return != null && r.pp_return > 0
+      ? `<span class="ret ${r.pp_return > (r.stake || 0) ? "up" : ""}" title="${esc("Position Payout paid" + (pp ? " · " + pp : ""))}">↩ ${money(r.pp_return)}</span>`
       : "";
     const flags = (r.flags || []).map(flagPill).join("");
     const metaBits = [];
@@ -166,6 +179,7 @@
     ${odds}
     ${stake}
     ${resultBadge(r)}
+    ${ret}
     ${pnl}
   </div>
   <div class="flag-row">${flags}</div>
@@ -206,18 +220,19 @@
     const pl = Number(b.pl) || 0;
     const cls = pl > 0 ? "up" : pl < 0 ? "dn" : "";
     const chip = (txt) => `<span class="bank-chip">${txt}</span>`;
-    const record = `${b.wins || 0}W · ${b.losses || 0}L`;
+    const record = `${b.wins || 0}W · ${b.places || 0}P · ${b.losses || 0}L`;
     return `
 <section class="bankcard" aria-label="Rolling bank">
   <div class="bank-head">
     <div>
-      <div class="bank-label">Bank · 1% of opening bank per horse · win-only · Bet365/BOG</div>
+      <div class="bank-label">Bank · 1% of opening bank per horse · Bet365 Position Payout</div>
       <div class="bank-amount"><span>${money(b.open)}</span><i>→</i><b>${money(b.now)}</b></div>
     </div>
     <span class="bank-pl ${cls}">${pl >= 0 ? "+" : ""}${money(pl)} ${state.date === todayISO() ? "today" : "day"}</span>
   </div>
   <div class="bank-chips">
     ${chip(`1% = <b>${money(b.stake ?? (b.open / 100))}</b> a horse`)}
+    ${chip(`single stake · 2nd 40% · 3rd 20%`)}
     ${chip(`staked ${money(b.staked || 0)}`)}
     ${chip(`<b>${record}</b>`)}
     ${b.pending ? chip(`${b.pending} pending`) : ""}

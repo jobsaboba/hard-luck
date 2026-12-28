@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T21:02:09+00:00",
+ "generated": "2026-12-28T21:36:00+00:00",
  "counts": {
   "flagged": 6,
   "races": 4,
@@ -17,6 +17,8 @@
    "class": 6,
    "distance": "1m 3f 23y",
    "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1338",
+   "runners": 13,
+   "places": 3,
    "flagged": [
     {
      "number": 10,
@@ -32,6 +34,7 @@
      "result_beaten": "nk",
      "result_sp": "33/1",
      "result_status": "",
+     "pp_places": 3,
      "flags": [
       {
        "kind": "hard_luck",
@@ -57,11 +60,13 @@
       "rp_analysis": "Imola was better than she was able to show as her path was repeatedly blocked from the turn in. [Richard Lowther]",
       "race_title": "Midnite It's Actually Pretty Good Handicap"
      },
-     "stake": 0.1,
+     "stake": 0.11,
      "odds_used": "28/1",
      "odds_dec": 29.0,
      "odds_source": "Bet365",
-     "pnl": -0.1
+     "pp_mult": 3.8497,
+     "pp_return": 0.42,
+     "pnl": 0.31
     },
     {
      "number": 3,
@@ -77,6 +82,7 @@
      "result_beaten": "nk",
      "result_sp": "40/1",
      "result_status": "",
+     "pp_places": 3,
      "flags": [
       {
        "kind": "hard_luck",
@@ -102,11 +108,13 @@
       "rp_analysis": "",
       "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
      },
-     "stake": 0.1,
+     "stake": 0.11,
      "odds_used": "18/1",
      "odds_dec": 19.0,
      "odds_source": "Bet365",
-     "pnl": -0.1
+     "pp_mult": 0.0,
+     "pp_return": 0.0,
+     "pnl": -0.11
     }
    ]
   },
@@ -117,6 +125,8 @@
    "class": 4,
    "distance": "4f 214y",
    "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1415",
+   "runners": 7,
+   "places": 2,
    "flagged": [
     {
      "number": 7,
@@ -132,6 +142,7 @@
      "result_beaten": "2\u00bc",
      "result_sp": "7/2 2Fav",
      "result_status": "",
+     "pp_places": 2,
      "flags": [
       {
        "kind": "hard_luck",
@@ -157,11 +168,13 @@
       "rp_analysis": "Ay Up Duck, in a first-time hood, closed up late in a well-run race. His win in July came off 1lb lower.",
       "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
      },
-     "stake": 0.1,
+     "stake": 0.11,
      "odds_used": "7/2",
      "odds_dec": 4.5,
      "odds_source": "Bet365",
-     "pnl": -0.1
+     "pp_mult": 0.0,
+     "pp_return": 0.0,
+     "pnl": -0.11
     },
     {
      "number": 3,
@@ -177,6 +190,7 @@
      "result_beaten": "1\u00bc",
      "result_sp": "40/1",
      "result_status": "",
+     "pp_places": 2,
      "flags": [
       {
        "kind": "hard_luck",
@@ -202,11 +216,13 @@
       "rp_analysis": "",
       "race_title": "Midnite: Built For 2026 Not 2006 Selling Stakes"
      },
-     "stake": 0.1,
+     "stake": 0.11,
      "odds_used": "40/1",
      "odds_dec": 41.0,
      "odds_source": "Bet365",
-     "pnl": -0.1
+     "pp_mult": 9.7,
+     "pp_return": 1.07,
+     "pnl": 0.96
     }
    ]
   },
@@ -217,6 +233,8 @@
    "class": 4,
    "distance": "2m 102y",
    "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1700",
+   "runners": 5,
+   "places": 2,
    "flagged": [
     {
      "number": 1,
@@ -232,6 +250,7 @@
      "result_beaten": "1\u00bd",
      "result_sp": "2/1 Fav",
      "result_status": "",
+     "pp_places": 2,
      "flags": [
       {
        "kind": "hard_luck",
@@ -257,11 +276,13 @@
       "rp_analysis": "Codiak, who was back down in grade, was held up in traffic early on the home bend but found nothing in the straight.",
       "race_title": "Midnite Built Different Handicap"
      },
-     "stake": 0.1,
+     "stake": 0.11,
      "odds_used": "7/4",
      "odds_dec": 2.75,
      "odds_source": "Bet365",
-     "pnl": -0.1
+     "pp_mult": 1.2,
+     "pp_return": 0.13,
+     "pnl": 0.02
     }
    ]
   },
@@ -272,6 +293,8 @@
    "class": 6,
    "distance": "6f 16y",
    "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1730",
+   "runners": 11,
+   "places": 3,
    "flagged": [
     {
      "number": 9,
@@ -287,6 +310,7 @@
      "result_beaten": "\u00bd",
      "result_sp": "50/1",
      "result_status": "",
+     "pp_places": 3,
      "flags": [
       {
        "kind": "hard_luck",
@@ -321,27 +345,30 @@
       "rp_analysis": "Cosmic Bond is better than the bare facts of this handicap debut suggest, hampered at a crucial stage as he was attempting to make ground. He still looks a bit raw but he should improve. [Richard Young]",
       "race_title": "ARC All Weather Bonus Handicap"
      },
-     "stake": 0.1,
+     "stake": 0.11,
      "odds_used": "28/1",
      "odds_dec": 29.0,
      "odds_source": "Bet365",
-     "pnl": -0.1
+     "pp_mult": 0.0,
+     "pp_return": 0.0,
+     "pnl": -0.11
     }
    ]
   }
  ],
  "bank": {
-  "open": 9.7,
-  "now": 9.1,
-  "pl": -0.6,
-  "stake": 0.1,
-  "staked": 0.6,
+  "open": 10.71,
+  "now": 11.67,
+  "pl": 0.96,
+  "stake": 0.11,
+  "staked": 0.66,
   "pending": 0,
   "settled": 6,
   "wins": 0,
-  "losses": 6,
+  "places": 3,
+  "losses": 3,
   "start": "2026-12-27",
   "start_amt": 10.0,
-  "rule": "1% of opening bank per horse \u00b7 win-only \u00b7 Bet365/BOG returns"
+  "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
  }
 }
