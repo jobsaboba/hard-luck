@@ -100,6 +100,21 @@
     return `<span class="flag-pill ${esc(f.kind)}">${esc(flagLabel(f.kind))}: ${esc(f.label)} <b>${fmtScore(f.points)}</b></span>`;
   }
 
+  function videoBox(v) {
+    if (!v) return `<div class="video-pending">Video review pending — comment-based flag only</div>`;
+    const trend = (v.late_trend || "").replace(/_/g, " ");
+    const trouble = (v.trouble || "").replace(/_/g, " ");
+    const bits = [trend, trouble].filter(Boolean).map(esc).join(" · ");
+    return `<div class="video-box">
+      <div class="v-head">
+        <span class="v-badge">Video reviewed</span>
+        <span class="v-trend">${bits}</span>
+        <span class="v-conf">${esc(v.confidence || "")}${v.confidence ? " confidence" : ""}</span>
+      </div>
+      ${v.notes ? `<p class="v-notes">${esc(v.notes)}</p>` : ""}
+    </div>`;
+  }
+
   function renderRunnerCard(r) {
     const odds = r.forecast_price ? `<span class="odds">${esc(r.forecast_price)}</span>` : "";
     const flags = (r.flags || []).map(flagPill).join("");
@@ -136,6 +151,7 @@
     ${resultBadge(r)}
   </div>
   <div class="flag-row">${flags}</div>
+  ${videoBox(r.video_review)}
   <div class="h-meta">${metaBits.join(" · ")}</div>
   ${last}
 </div>`;
@@ -231,6 +247,7 @@
     <span class="chip amber"><b>${esc(c.hard_luck || 0)}</b> hard luck</span>
     <span class="chip rose"><b>${esc(c.soft_ride || 0)}</b> soft ride</span>
     ${c.start ? `<span class="chip sky"><b>${esc(c.start)}</b> start</span>` : ""}
+    <span class="chip"><b>${esc(c.video_reviewed || 0)}</b> video reviewed</span>
   </div>
 </section>
 ${renderContent()}`;

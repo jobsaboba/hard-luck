@@ -1,12 +1,13 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T12:15:04+00:00",
+ "generated": "2026-12-28T12:39:08+00:00",
  "counts": {
   "flagged": 7,
   "races": 5,
   "hard_luck": 3,
   "soft_ride": 1,
-  "start": 3
+  "start": 3,
+  "video_reviewed": 4
  },
  "races": [
   {
@@ -41,6 +42,7 @@
      "hard_luck": false,
      "soft_ride": false,
      "start": true,
+     "video_review": null,
      "prev_run": {
       "date": "2026-11-18",
       "course": "Kmp",
@@ -77,6 +79,16 @@
      "hard_luck": false,
      "soft_ride": false,
      "start": true,
+     "video_review": {
+      "early_position": "rear",
+      "late_trend": "closing",
+      "pace_change": "quickening",
+      "trouble": "slow_start",
+      "ride_style": "ridden_out",
+      "notes": "Slowly into stride and behind early, then stayed on late from rear to grab 3rd \u2014 late closing run confirmed. Positive is the strong finish from a slow start, not an interference story.",
+      "confidence": "medium",
+      "reviewed_at": "2026-12-28T12:38:57"
+     },
      "prev_run": {
       "date": "2026-12-14",
       "course": "Lingfield",
@@ -123,6 +135,7 @@
      "hard_luck": false,
      "soft_ride": true,
      "start": false,
+     "video_review": null,
      "prev_run": {
       "date": "2026-07-14",
       "course": "Beverley",
@@ -169,6 +182,7 @@
      "hard_luck": false,
      "soft_ride": false,
      "start": true,
+     "video_review": null,
      "prev_run": {
       "date": "2026-11-24",
       "course": "Wolverhampton",
@@ -215,6 +229,16 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
+     "video_review": {
+      "early_position": "rear",
+      "late_trend": "one_paced",
+      "pace_change": "same",
+      "trouble": "unclear",
+      "ride_style": "ridden_out",
+      "notes": "Held up in rear and never landed a blow; the reported hampering on the inside over 1f out is not clearly confirmed from the replay angle. No late surge \u2014 not a strong hard-luck confirmation.",
+      "confidence": "medium",
+      "reviewed_at": "2026-12-28T12:38:57"
+     },
      "prev_run": {
       "date": "2026-12-17",
       "course": "Chelmsford City",
@@ -261,6 +285,16 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
+     "video_review": {
+      "early_position": "rear",
+      "late_trend": "closing",
+      "pace_change": "quickening",
+      "trouble": "unclear",
+      "ride_style": "ridden_out",
+      "notes": "Came from rear to finish 2nd, closing well late \u2014 strong finishing run confirmed. The reported hampering/switching around 2f out is not clearly isolated from this camera angle.",
+      "confidence": "medium",
+      "reviewed_at": "2026-12-28T12:38:57"
+     },
      "prev_run": {
       "date": "2026-12-03",
       "course": "Southwell",
@@ -297,6 +331,16 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
+     "video_review": {
+      "early_position": "rear",
+      "late_trend": "weakening",
+      "pace_change": "slowing",
+      "trouble": "awkward_start",
+      "ride_style": "ridden_out",
+      "notes": "Unfazed/untidy start and always outpaced in rear, weakening late. Slow-start comment confirmed, but no hard-luck interference \u2014 not a horse to back on this run's evidence.",
+      "confidence": "medium",
+      "reviewed_at": "2026-12-28T12:38:57"
+     },
      "prev_run": {
       "date": "2026-12-26",
       "course": "Wolverhampton",

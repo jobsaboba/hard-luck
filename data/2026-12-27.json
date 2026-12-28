@@ -1,12 +1,13 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-28T12:15:04+00:00",
+ "generated": "2026-12-28T12:39:08+00:00",
  "counts": {
   "flagged": 9,
   "races": 5,
   "hard_luck": 3,
   "soft_ride": 0,
-  "start": 6
+  "start": 6,
+  "video_reviewed": 0
  },
  "races": [
   {
@@ -41,6 +42,7 @@
      "hard_luck": false,
      "soft_ride": false,
      "start": true,
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-08",
       "course": "Wolverhampton",
@@ -77,6 +79,7 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-12",
       "course": "Wolverhampton",
@@ -113,6 +116,7 @@
      "hard_luck": false,
      "soft_ride": false,
      "start": true,
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-12",
       "course": "Wolverhampton",
@@ -159,6 +163,7 @@
      "hard_luck": false,
      "soft_ride": false,
      "start": true,
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-07",
       "course": "Wolverhampton",
@@ -205,6 +210,7 @@
      "hard_luck": false,
      "soft_ride": false,
      "start": true,
+     "video_review": null,
      "prev_run": {
       "date": "2026-11-25",
       "course": "Newcastle",
@@ -251,6 +257,7 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-12",
       "course": "Wolverhampton",
@@ -287,6 +294,7 @@
      "hard_luck": false,
      "soft_ride": false,
      "start": true,
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-08",
       "course": "Wolverhampton",
@@ -333,6 +341,7 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-08",
       "course": "Southwell",
@@ -369,6 +378,7 @@
      "hard_luck": false,
      "soft_ride": false,
      "start": true,
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-09",
       "course": "Kmp",
