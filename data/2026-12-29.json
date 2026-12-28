@@ -1,12 +1,12 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-28T21:01:23+00:00",
+ "generated": "2026-12-28T21:02:09+00:00",
  "counts": {
   "flagged": 3,
   "races": 3,
   "hard_luck": 3,
   "soft_ride": 0,
-  "start": 1,
+  "start": 0,
   "video_reviewed": 3
  },
  "races": [
@@ -65,7 +65,12 @@
       "rp_comment": "In touch, not clear run over 1f out, kept on but no extra inside final furlong",
       "rp_analysis": "Saxophonic didn't get a clear run at things early in the straight but lacked a punch in the finish once in the open. A winner over 2m last time, he probably wants a staying trip now.",
       "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
-     }
+     },
+     "stake": 0.09,
+     "odds_used": "4/1",
+     "odds_dec": 5.0,
+     "odds_source": "Bet365",
+     "pnl": null
     }
    ]
   },
@@ -124,7 +129,12 @@
       "rp_comment": "In touch, bit short of room from over 1f out, weakened final 110yds (stewards reported gelding from distance approaching and inside final furlong raced in restricted room)",
       "rp_analysis": "Tan Rapido, another stepping up in grade, had a nice tow but didn't have much of a gap to run into between the runner-up and the rail in the straight and perhaps he held back a bit. [Steffan Edwards]",
       "race_title": "Midnite Built Different Handicap"
-     }
+     },
+     "stake": 0.09,
+     "odds_used": "4/1",
+     "odds_dec": 5.0,
+     "odds_source": "Bet365",
+     "pnl": null
     }
    ]
   },
@@ -160,17 +170,12 @@
        "kind": "hard_luck",
        "label": "denied a run / checked / hampered",
        "points": 2.08
-      },
-      {
-       "kind": "start",
-       "label": "slow/awkward start",
-       "points": 1.15
       }
      ],
      "main_flag": "hard_luck",
      "hard_luck": true,
      "soft_ride": false,
-     "start": true,
+     "start": false,
      "video_review": {
       "early_position": "rear",
       "late_trend": "one_paced",
@@ -193,9 +198,28 @@
       "rp_comment": "Dwelt start, in rear, headway on inner over 1f out, bit short of room, hung left and weakened inside final furlong (jockey said gelding hung left-handed and was denied a clear run inside final furlong)",
       "rp_analysis": "",
       "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
-     }
+     },
+     "stake": 0.09,
+     "odds_used": "6/1",
+     "odds_dec": 7.0,
+     "odds_source": "Bet365",
+     "pnl": null
     }
    ]
   }
- ]
+ ],
+ "bank": {
+  "open": 9.1,
+  "now": 9.1,
+  "pl": 0.0,
+  "stake": 0.09,
+  "staked": 0.27,
+  "pending": 3,
+  "settled": 0,
+  "wins": 0,
+  "losses": 0,
+  "start": "2026-12-27",
+  "start_amt": 10.0,
+  "rule": "1% of opening bank per horse \u00b7 win-only \u00b7 Bet365/BOG returns"
+ }
 }

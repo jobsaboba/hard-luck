@@ -1,13 +1,347 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T20:57:11+00:00",
+ "generated": "2026-12-28T21:02:09+00:00",
  "counts": {
-  "flagged": 0,
-  "races": 0,
-  "hard_luck": 0,
+  "flagged": 6,
+  "races": 4,
+  "hard_luck": 6,
   "soft_ride": 0,
   "start": 0,
-  "video_reviewed": 0
+  "video_reviewed": 1
  },
- "races": []
+ "races": [
+  {
+   "time": "13:38",
+   "meeting": "Southwell",
+   "title": "Midnite: Built For 2026 Not 2006 Handicap",
+   "class": 6,
+   "distance": "1m 3f 23y",
+   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1338",
+   "flagged": [
+    {
+     "number": 10,
+     "name": "Imola",
+     "trainer": "Joey Ramsden",
+     "jockey": "Daniel Muscutt",
+     "forecast_price": "33/1",
+     "or": 60,
+     "weight": "9-9",
+     "score": 6.65,
+     "tier": "Strong",
+     "result_pos": 3,
+     "result_beaten": "nk",
+     "result_sp": "33/1",
+     "result_status": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-15",
+      "course": "Wolverhampton",
+      "distance": "12F",
+      "position": 7,
+      "field_size": 10,
+      "beaten": "3\u00be",
+      "sp": "12/1",
+      "comment": "chased leaders, lost place over 7f out, no impression after",
+      "rp_comment": "Prominent, lost position halfway, not clear run repeatedly from 2f out (jockey said mare was denied a clear run in home straight)",
+      "rp_analysis": "Imola was better than she was able to show as her path was repeatedly blocked from the turn in. [Richard Lowther]",
+      "race_title": "Midnite It's Actually Pretty Good Handicap"
+     },
+     "stake": 0.1,
+     "odds_used": "28/1",
+     "odds_dec": 29.0,
+     "odds_source": "Bet365",
+     "pnl": -0.1
+    },
+    {
+     "number": 3,
+     "name": "Jack Andrea",
+     "trainer": "D Donovan",
+     "jockey": "David Probert",
+     "forecast_price": "66/1",
+     "or": 63,
+     "weight": "9-12",
+     "score": 5.0,
+     "tier": "Strong",
+     "result_pos": 13,
+     "result_beaten": "nk",
+     "result_sp": "40/1",
+     "result_status": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "short of room",
+       "points": 5.0
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-21",
+      "course": "Wolverhampton",
+      "distance": "12F",
+      "position": 11,
+      "field_size": 12,
+      "beaten": "26",
+      "sp": "25/1",
+      "comment": "prominent early, in touch, lost place over 2f out",
+      "rp_comment": "Pressed leaders but raced wide early, in touch after 4f, midfield over 3f out, weakening when short of room over 2f out (trainer could offer no explanation for the poor form shown)",
+      "rp_analysis": "",
+      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
+     },
+     "stake": 0.1,
+     "odds_used": "18/1",
+     "odds_dec": 19.0,
+     "odds_source": "Bet365",
+     "pnl": -0.1
+    }
+   ]
+  },
+  {
+   "time": "14:15",
+   "meeting": "Southwell",
+   "title": "Make The Move To Midnite Handicap",
+   "class": 4,
+   "distance": "4f 214y",
+   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1415",
+   "flagged": [
+    {
+     "number": 7,
+     "name": "Ay Up Duck",
+     "trainer": "M Appleby",
+     "jockey": "David Probert",
+     "forecast_price": "11/2",
+     "or": 75,
+     "weight": "8-13",
+     "score": 9.8,
+     "tier": "Standout",
+     "result_pos": 6,
+     "result_beaten": "2\u00bc",
+     "result_sp": "7/2 2Fav",
+     "result_status": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-19",
+      "course": "Wolverhampton",
+      "distance": "6F",
+      "position": 5,
+      "field_size": 7,
+      "beaten": "2\u00be",
+      "sp": "17/2",
+      "comment": "prominent in main group, outpaced and lost ground 2f out, rallied and stayed on again inside final furlong",
+      "rp_comment": "Towards rear, headway from over 1f out, kept on inside final furlong, not clear run final strides",
+      "rp_analysis": "Ay Up Duck, in a first-time hood, closed up late in a well-run race. His win in July came off 1lb lower.",
+      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
+     },
+     "stake": 0.1,
+     "odds_used": "7/2",
+     "odds_dec": 4.5,
+     "odds_source": "Bet365",
+     "pnl": -0.1
+    },
+    {
+     "number": 3,
+     "name": "Bassenthwaite",
+     "trainer": "M Murphy",
+     "jockey": "Callum Shepherd",
+     "forecast_price": "16/1",
+     "or": 81,
+     "weight": "9-5",
+     "score": 7.7,
+     "tier": "Strong",
+     "result_pos": 2,
+     "result_beaten": "1\u00bc",
+     "result_sp": "40/1",
+     "result_status": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-11-27",
+      "course": "Southwell",
+      "distance": "6F",
+      "position": 6,
+      "field_size": 6,
+      "beaten": "15\u00bd",
+      "sp": "16/1",
+      "comment": "midfield, ridden over 2f out, weakened inside final furlong",
+      "rp_comment": "Hampered start, in touch, weakened from over 1f out (jockey said gelding stopped quickly; vet said a post-race examination revealed no abnormalities)",
+      "rp_analysis": "",
+      "race_title": "Midnite: Built For 2026 Not 2006 Selling Stakes"
+     },
+     "stake": 0.1,
+     "odds_used": "40/1",
+     "odds_dec": 41.0,
+     "odds_source": "Bet365",
+     "pnl": -0.1
+    }
+   ]
+  },
+  {
+   "time": "17:00",
+   "meeting": "Southwell",
+   "title": "Midnite Are Upping The Betting Game Handicap",
+   "class": 4,
+   "distance": "2m 102y",
+   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1700",
+   "flagged": [
+    {
+     "number": 1,
+     "name": "Codiak (IRE)",
+     "trainer": "E Bethell",
+     "jockey": "Billy Loughnane",
+     "forecast_price": "5/1",
+     "or": 86,
+     "weight": "10-3",
+     "score": 5.25,
+     "tier": "Strong",
+     "result_pos": 2,
+     "result_beaten": "1\u00bd",
+     "result_sp": "2/1 Fav",
+     "result_status": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 3.86
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-11-24",
+      "course": "Wolverhampton",
+      "distance": "14F",
+      "position": 7,
+      "field_size": 9,
+      "beaten": "9\u00bd",
+      "sp": "4/1",
+      "comment": "early to post wearing hood and mounted on course, slowly into stride, towards rear, headway 3f out, ridden 2f out, no further impression 1f out",
+      "rp_comment": "Taken down early, slowly into stride, towards rear, not clear run over 3f out, some headway over 2f out, weakened from over 1f out",
+      "rp_analysis": "Codiak, who was back down in grade, was held up in traffic early on the home bend but found nothing in the straight.",
+      "race_title": "Midnite Built Different Handicap"
+     },
+     "stake": 0.1,
+     "odds_used": "7/4",
+     "odds_dec": 2.75,
+     "odds_source": "Bet365",
+     "pnl": -0.1
+    }
+   ]
+  },
+  {
+   "time": "17:30",
+   "meeting": "Southwell",
+   "title": "Midnite A Next Generation Betting App Handicap",
+   "class": 6,
+   "distance": "6f 16y",
+   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1730",
+   "flagged": [
+    {
+     "number": 9,
+     "name": "Cosmic Bond",
+     "trainer": "D Shaw",
+     "jockey": "Faye McManoman",
+     "forecast_price": "33/1",
+     "or": 53,
+     "weight": "8-11",
+     "score": 6.05,
+     "tier": "Strong",
+     "result_pos": 5,
+     "result_beaten": "\u00bd",
+     "result_sp": "50/1",
+     "result_status": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": {
+      "early_position": "rear",
+      "late_trend": "one_paced",
+      "pace_change": "same",
+      "trouble": "unclear",
+      "ride_style": "ridden_out",
+      "notes": "Held up in rear and never landed a blow; the reported hampering on the inside over 1f out is not clearly confirmed from the replay angle. No late surge \u2014 not a strong hard-luck confirmation.",
+      "confidence": "medium",
+      "reviewed_at": "2026-12-28T12:38:57"
+     },
+     "prev_run": {
+      "date": "2026-12-17",
+      "course": "Chelmsford City",
+      "distance": "6F",
+      "position": 4,
+      "field_size": 6,
+      "beaten": "7",
+      "sp": "66/1",
+      "comment": "in rear, hampered on inside over 1f out, no impression",
+      "rp_comment": "Flyjumped start, in rear in bunched field, steady headway when hampered against far rail over 1f out, never dangerous after",
+      "rp_analysis": "Cosmic Bond is better than the bare facts of this handicap debut suggest, hampered at a crucial stage as he was attempting to make ground. He still looks a bit raw but he should improve. [Richard Young]",
+      "race_title": "ARC All Weather Bonus Handicap"
+     },
+     "stake": 0.1,
+     "odds_used": "28/1",
+     "odds_dec": 29.0,
+     "odds_source": "Bet365",
+     "pnl": -0.1
+    }
+   ]
+  }
+ ],
+ "bank": {
+  "open": 9.7,
+  "now": 9.1,
+  "pl": -0.6,
+  "stake": 0.1,
+  "staked": 0.6,
+  "pending": 0,
+  "settled": 6,
+  "wins": 0,
+  "losses": 6,
+  "start": "2026-12-27",
+  "start_amt": 10.0,
+  "rule": "1% of opening bank per horse \u00b7 win-only \u00b7 Bet365/BOG returns"
+ }
 }

@@ -1,10 +1,10 @@
 /* Hard Luck — app shell + network-first data with offline fallback */
-const CACHE = "hl-v3";
+const CACHE = "hl-v5";
 const SHELL = [
   "./",
   "./index.html",
-  "./styles.css",
-  "./app.js",
+  "./styles.css?v=5",
+  "./app.js?v=5",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
@@ -41,7 +41,7 @@ self.addEventListener("fetch", (event) => {
         return res;
       })
       .catch(async () => {
-        const hit = await caches.match(req);
+        const hit = await caches.match(req, { ignoreSearch: true });
         if (hit) return hit;
         if (req.mode === "navigate") {
           const shell = await caches.match(new URL("./index.html", self.location.href).href);

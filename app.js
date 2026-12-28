@@ -53,6 +53,10 @@
     if (v === 0) return "0";
     return (v > 0 ? "+" : "−") + Math.abs(v).toFixed(2).replace(/0+$/, "").replace(/\.$/, "");
   }
+  function money(v) {
+    const n = Number(v) || 0;
+    return (n < 0 ? "−" : "") + "£" + Math.abs(n).toFixed(2);
+  }
   function resultBadge(r) {
     const pos = r && r.result_pos != null ? Number(r.result_pos) : NaN;
     if (Number.isFinite(pos) && pos > 0) {
@@ -119,7 +123,16 @@
   }
 
   function renderRunnerCard(r) {
-    const odds = r.forecast_price ? `<span class="odds">${esc(r.forecast_price)}</span>` : "";
+    const oddsVal = r.odds_used || r.forecast_price || "";
+    const odds = oddsVal
+      ? `<span class="odds" title="${esc((r.odds_source || "Card") + " odds")}">${esc(oddsVal)}</span>`
+      : "";
+    const stake = r.stake != null
+      ? `<span class="stake" title="Stake = 1% of the day's opening bank">${money(r.stake)}</span>`
+      : "";
+    const pnl = r.pnl != null
+      ? `<span class="pnl ${r.pnl > 0 ? "up" : r.pnl < 0 ? "dn" : ""}" title="Settled profit/loss">${r.pnl > 0 ? "+" : ""}${money(r.pnl)}</span>`
+      : "";
     const flags = (r.flags || []).map(flagPill).join("");
     const metaBits = [];
     if (r.trainer) metaBits.push(`Trainer ${esc(r.trainer)}`);
@@ -151,7 +164,9 @@
     <span class="h-num">${esc(r.number)}</span>
     <span class="h-name">${esc(r.name)}</span>
     ${odds}
+    ${stake}
     ${resultBadge(r)}
+    ${pnl}
   </div>
   <div class="flag-row">${flags}</div>
   ${videoBox(r.video_review)}
@@ -160,18 +175,15 @@
 </div>`;
   }
 
-  function renderRaces(day, filter) {
+  function renderRaces(day) {
     const races = [];
     for (const race of day.races || []) {
-      let flagged = race.flagged || [];
-      if (filter === "hard_luck") flagged = flagged.filter((r) => r.hard_luck);
-      else if (filter === "soft_ride") flagged = flagged.filter((r) => r.soft_ride);
+      const flagged = (race.flagged || []).filter((r) => r.hard_luck);
       if (!flagged.length) continue;
       races.push({ ...race, flagged });
     }
     if (!races.length) {
-      const label = filter === "hard_luck" ? "hard-luck" : filter === "soft_ride" ? "soft-ride" : "hard-luck or soft-ride";
-      return `<div class="empty"><h2>No ${esc(label)} flags</h2><p>Nothing flagged for ${esc(shortDate(day.date))} in this view.</p></div>`;
+      return `<div class="empty"><h2>No hard-luck runners</h2><p>Nothing video-confirmed for ${esc(shortDate(day.date))}.</p></div>`;
     }
     return races.map((race) => {
       const meta = [race.class != null ? `Cl${race.class}` : "", race.distance].filter(Boolean).join(" · ");
@@ -188,19 +200,36 @@
     }).join("");
   }
 
+  function renderBank(day) {
+    const b = day && day.bank;
+    if (!b) return "";
+    const pl = Number(b.pl) || 0;
+    const cls = pl > 0 ? "up" : pl < 0 ? "dn" : "";
+    const chip = (txt) => `<span class="bank-chip">${txt}</span>`;
+    const record = `${b.wins || 0}W · ${b.losses || 0}L`;
+    return `
+<section class="bankcard" aria-label="Rolling bank">
+  <div class="bank-head">
+    <div>
+      <div class="bank-label">Bank · 1% of opening bank per horse · win-only · Bet365/BOG</div>
+      <div class="bank-amount"><span>${money(b.open)}</span><i>→</i><b>${money(b.now)}</b></div>
+    </div>
+    <span class="bank-pl ${cls}">${pl >= 0 ? "+" : ""}${money(pl)} ${state.date === todayISO() ? "today" : "day"}</span>
+  </div>
+  <div class="bank-chips">
+    ${chip(`1% = <b>${money(b.stake ?? (b.open / 100))}</b> a horse`)}
+    ${chip(`staked ${money(b.staked || 0)}`)}
+    ${chip(`<b>${record}</b>`)}
+    ${b.pending ? chip(`${b.pending} pending`) : ""}
+    ${chip(`since ${esc(b.start || "")} · started ${money(b.start_amt || 0)}`)}
+  </div>
+</section>`;
+  }
+
   function renderContent() {
     const day = state.day;
     if (!day) return "";
-    const c = day.counts || {};
-    const tabs = [
-      { id: "all", label: "All", n: c.flagged || 0 },
-      { id: "hard_luck", label: "Hard luck", n: c.hard_luck || 0 },
-      { id: "soft_ride", label: "Soft ride", n: c.soft_ride || 0 },
-    ];
-    const seg = tabs.map((t) =>
-      `<button type="button" class="${state.filter === t.id ? "on" : ""}" data-filter="${t.id}">${esc(t.label)}<b>${t.n}</b></button>`
-    ).join("");
-    return `<div class="seg" role="tablist">${seg}</div>${renderRaces(day, state.filter)}`;
+    return renderRaces(day);
   }
 
   function renderDateTabs() {
@@ -245,14 +274,12 @@
 <section class="summary">
   <div class="day-title">${esc(longDate(day.date))}</div>
   <div class="chips">
-    <span class="chip amber"><b>${esc(c.flagged || 0)}</b> flagged</span>
+    <span class="chip amber"><b>${esc(c.hard_luck || c.flagged || 0)}</b> hard luck</span>
     <span class="chip"><b>${esc(c.races || 0)}</b> race${c.races === 1 ? "" : "s"}</span>
-    <span class="chip amber"><b>${esc(c.hard_luck || 0)}</b> hard luck</span>
-    <span class="chip rose"><b>${esc(c.soft_ride || 0)}</b> soft ride</span>
-    ${c.start ? `<span class="chip sky"><b>${esc(c.start)}</b> start</span>` : ""}
     <span class="chip"><b>${esc(c.video_reviewed || 0)}</b> video reviewed</span>
   </div>
 </section>
+${renderBank(day)}
 ${renderContent()}`;
   }
 

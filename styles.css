@@ -65,6 +65,30 @@ button,input{font:inherit}
 .seg button b{display:inline-block;margin-left:3px;font-size:11px;opacity:.85}
 .seg button.on{background:var(--amber);color:#161006}
 
+
+/* rolling bank */
+.bankcard{
+  background:linear-gradient(160deg,rgba(45,34,14,.72),rgba(13,21,36,.96));
+  border:1px solid var(--amber-line);border-radius:var(--radius);
+  padding:12px 14px;margin-bottom:12px;
+}
+.bank-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.bank-label{font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);line-height:1.35}
+.bank-amount{display:flex;align-items:baseline;gap:7px;margin-top:3px;font-weight:900;line-height:1.05}
+.bank-amount span{font-size:15px;color:var(--muted)}
+.bank-amount i{font-style:normal;font-size:12px;color:var(--faint)}
+.bank-amount b{font-size:25px;color:var(--amber2);letter-spacing:.2px}
+.bank-pl{flex:none;font-size:11.5px;font-weight:900;border-radius:999px;padding:5px 9px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);white-space:nowrap}
+.bank-pl.up{color:var(--green);background:var(--green-bg);border-color:var(--green-line)}
+.bank-pl.dn{color:#fecaca;background:rgba(127,29,29,.35);border-color:rgba(248,113,113,.4)}
+.bank-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.bank-chip{font-size:10.5px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);border-radius:999px;padding:3px 8px;white-space:nowrap}
+.bank-chip b{color:var(--ink);font-weight:900}
+.stake{display:inline-flex;align-items:center;font-size:10.5px;font-weight:900;border-radius:7px;padding:1px 6px;border:1px solid var(--sky-line);background:var(--sky-bg);color:#bae6fd;white-space:nowrap}
+.pnl{display:inline-flex;align-items:center;font-size:10.5px;font-weight:900;border-radius:7px;padding:1px 6px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);white-space:nowrap}
+.pnl.up{color:var(--green);border-color:var(--green-line);background:var(--green-bg)}
+.pnl.dn{color:#fecaca;border-color:rgba(248,113,113,.4);background:rgba(127,29,29,.35)}
+
 .race{background:linear-gradient(180deg,var(--panel),rgba(11,20,36,.9));border:1px solid var(--line);border-radius:15px;margin-bottom:12px;overflow:hidden;box-shadow:0 8px 22px rgba(0,0,0,.16)}
 .race-head{padding:11px 13px 9px;border-bottom:1px solid rgba(148,180,220,.1);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .race-time{font-size:17px;font-weight:900;color:var(--amber2);letter-spacing:.2px}
