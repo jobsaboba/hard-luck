@@ -1,0 +1,315 @@
+/* Hard Luck — flagged no-clear-run / soft-ride runners PWA. No dependencies. */
+(() => {
+  "use strict";
+
+  const $ = (sel) => document.querySelector(sel);
+  const els = {
+    app: $("#app"),
+    dateInput: $("#dateInput"),
+    prevDate: $("#prevDate"),
+    nextDate: $("#nextDate"),
+    dateTabs: $("#dateTabs"),
+    refresh: $("#refreshBtn"),
+  };
+  const state = { index: null, date: null, day: null, filter: "all", loading: false };
+
+  const esc = (v) =>
+    String(v ?? "").replace(/[&<>"']/g, (c) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+    }[c]));
+
+  function parseISO(iso) {
+    const [y, m, d] = String(iso || "").split("-").map(Number);
+    if (!y || !m || !d) return null;
+    return new Date(Date.UTC(y, m - 1, d));
+  }
+  function longDate(iso) {
+    const dt = parseISO(iso);
+    if (!dt) return iso || "";
+    return dt.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  }
+  function shortDate(iso) {
+    const dt = parseISO(iso);
+    if (!dt) return iso || "";
+    return dt.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  }
+  function tabDate(iso) {
+    const dt = parseISO(iso);
+    if (!dt) return iso || "";
+    return dt.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+  }
+  function todayISO() {
+    const d = new Date();
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function ordinal(n) {
+    n = Number(n);
+    if (!n) return "";
+    if (n % 100 >= 11 && n % 100 <= 13) return n + "th";
+    return n + ({ 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th");
+  }
+  function fmtScore(n) {
+    const v = Number(n) || 0;
+    if (v === 0) return "0";
+    return (v > 0 ? "+" : "−") + Math.abs(v).toFixed(2).replace(/0+$/, "").replace(/\.$/, "");
+  }
+  function resultBadge(r) {
+    const pos = r && r.result_pos != null ? Number(r.result_pos) : NaN;
+    if (Number.isFinite(pos) && pos > 0) {
+      const cls = pos === 1 ? "r1" : pos === 2 ? "r2" : pos === 3 ? "r3" : "rx";
+      return `<span class="resbox ${cls}" title="Finishing position">${esc(ordinal(pos))}</span>`;
+    }
+    const st = ((r && r.result_status) || "").trim();
+    if (st) return `<span class="resbox st">${esc(st)}</span>`;
+    return `<span class="resbox pending" title="Result not in yet">–</span>`;
+  }
+
+  async function fetchJSON(path) {
+    const bust = path + (path.includes("?") ? "&" : "?") + "t=" + Date.now();
+    const res = await fetch(bust, { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return res.json();
+  }
+  async function loadIndex(force) {
+    if (state.index && !force) return state.index;
+    state.index = await fetchJSON("data/index.json");
+    return state.index;
+  }
+  const datesAsc = () => [...((state.index && state.index.dates) || [])].sort();
+  const datesDesc = () => datesAsc().reverse();
+  function defaultDate() {
+    const dates = datesAsc();
+    const today = todayISO();
+    if (dates.includes(today)) return today;
+    return (state.index && state.index.latest) || dates[dates.length - 1] || today;
+  }
+  function toast(msg) {
+    const old = document.querySelector(".toast");
+    if (old) old.remove();
+    const t = document.createElement("div");
+    t.className = "toast";
+    t.textContent = msg;
+    document.body.appendChild(t);
+    setTimeout(() => t.remove(), 2600);
+  }
+
+  function flagLabel(kind) {
+    return kind === "hard_luck" ? "Hard luck" : kind === "soft_ride" ? "Soft ride" : "Start trouble";
+  }
+  function flagPill(f) {
+    return `<span class="flag-pill ${esc(f.kind)}">${esc(flagLabel(f.kind))}: ${esc(f.label)} <b>${fmtScore(f.points)}</b></span>`;
+  }
+
+  function renderRunnerCard(r) {
+    const odds = r.forecast_price ? `<span class="odds">${esc(r.forecast_price)}</span>` : "";
+    const flags = (r.flags || []).map(flagPill).join("");
+    const metaBits = [];
+    if (r.trainer) metaBits.push(`Trainer ${esc(r.trainer)}`);
+    if (r.jockey) metaBits.push(`Jockey ${esc(r.jockey)}`);
+    if (r.weight) metaBits.push(`${esc(r.weight)}`);
+    if (r.or != null) metaBits.push(`OR ${esc(r.or)}`);
+    if (r.tier) metaBits.push(`<span class="tier">${esc(r.tier)} ${fmtScore(r.score)}</span>`);
+    else if (r.score) metaBits.push(`Score ${fmtScore(r.score)}`);
+    const pr = r.prev_run || {};
+    let last = "";
+    if (pr.date || pr.comment) {
+      const bits = [];
+      if (pr.position) {
+        let b = `${ordinal(pr.position)}${pr.field_size ? " of " + esc(pr.field_size) : ""}`;
+        if (pr.beaten) b += `, beaten ${esc(pr.beaten)}`;
+        if (pr.sp) b += ` · SP ${esc(pr.sp)}`;
+        bits.push(esc(b));
+      }
+      if (pr.course) bits.push(`${esc(pr.course)}${pr.distance ? " " + esc(pr.distance) : ""}`);
+      if (pr.date) bits.push(esc(shortDate(pr.date)));
+      last = `<div class="h-last">
+        <span class="lbl">Last run</span><span class="prev-line">${bits.join(" · ")}</span>
+        ${pr.comment ? `<span class="comment">“${esc(pr.comment)}”</span>` : ""}
+      </div>`;
+    }
+    return `
+<div class="hcard">
+  <div class="h-top">
+    <span class="h-num">${esc(r.number)}</span>
+    <span class="h-name">${esc(r.name)}</span>
+    ${odds}
+    ${resultBadge(r)}
+  </div>
+  <div class="flag-row">${flags}</div>
+  <div class="h-meta">${metaBits.join(" · ")}</div>
+  ${last}
+</div>`;
+  }
+
+  function renderRaces(day, filter) {
+    const races = [];
+    for (const race of day.races || []) {
+      let flagged = race.flagged || [];
+      if (filter === "hard_luck") flagged = flagged.filter((r) => r.hard_luck);
+      else if (filter === "soft_ride") flagged = flagged.filter((r) => r.soft_ride);
+      if (!flagged.length) continue;
+      races.push({ ...race, flagged });
+    }
+    if (!races.length) {
+      const label = filter === "hard_luck" ? "hard-luck" : filter === "soft_ride" ? "soft-ride" : "hard-luck or soft-ride";
+      return `<div class="empty"><h2>No ${esc(label)} flags</h2><p>Nothing flagged for ${esc(shortDate(day.date))} in this view.</p></div>`;
+    }
+    return races.map((race) => {
+      const meta = [race.class != null ? `Cl${race.class}` : "", race.distance].filter(Boolean).join(" · ");
+      return `
+<section class="race">
+  <div class="race-head">
+    <span class="race-time">${esc(race.time)}</span>
+    <span class="race-meet">${esc(race.meeting)}</span>
+    <span class="race-meta">${esc(meta)}</span>
+  </div>
+  ${race.title ? `<div class="race-title">${esc(race.title)}</div>` : ""}
+  ${race.flagged.map(renderRunnerCard).join("")}
+</section>`;
+    }).join("");
+  }
+
+  function renderContent() {
+    const day = state.day;
+    if (!day) return "";
+    const c = day.counts || {};
+    const tabs = [
+      { id: "all", label: "All", n: c.flagged || 0 },
+      { id: "hard_luck", label: "Hard luck", n: c.hard_luck || 0 },
+      { id: "soft_ride", label: "Soft ride", n: c.soft_ride || 0 },
+    ];
+    const seg = tabs.map((t) =>
+      `<button type="button" class="${state.filter === t.id ? "on" : ""}" data-filter="${t.id}">${esc(t.label)}<b>${t.n}</b></button>`
+    ).join("");
+    return `<div class="seg" role="tablist">${seg}</div>${renderRaces(day, state.filter)}`;
+  }
+
+  function renderDateTabs() {
+    const dates = datesDesc();
+    els.dateTabs.innerHTML = dates.map((d) => {
+      const label = d === todayISO() ? "Today" : tabDate(d);
+      return `<button type="button" class="day-tab ${d === state.date ? "on" : ""}" data-date="${esc(d)}">${esc(label)}</button>`;
+    }).join("");
+  }
+
+  function renderEmptyDate(date) {
+    const dates = datesAsc();
+    const earliest = dates[0] || "";
+    els.app.innerHTML = `
+<div class="summary"><div class="day-title">${esc(longDate(date))}</div></div>
+<div class="empty"><h2>No data for ${esc(shortDate(date))}</h2>
+<p>${earliest ? `Reports are available from ${esc(shortDate(earliest))}.` : "No reports yet."}</p></div>`;
+  }
+
+  function updateNav() {
+    const dates = datesAsc();
+    const idx = dates.indexOf(state.date);
+    els.dateInput.value = state.date || "";
+    if (dates.length) {
+      els.dateInput.min = dates[0];
+      els.dateInput.max = dates[dates.length - 1];
+    }
+    els.prevDate.disabled = idx <= 0;
+    els.nextDate.disabled = idx < 0 || idx >= dates.length - 1;
+  }
+
+  function render() {
+    updateNav();
+    renderDateTabs();
+    const day = state.day;
+    if (!day) {
+      renderEmptyDate(state.date || todayISO());
+      return;
+    }
+    const c = day.counts || {};
+    els.app.innerHTML = `
+<section class="summary">
+  <div class="day-title">${esc(longDate(day.date))}</div>
+  <div class="chips">
+    <span class="chip amber"><b>${esc(c.flagged || 0)}</b> flagged</span>
+    <span class="chip"><b>${esc(c.races || 0)}</b> race${c.races === 1 ? "" : "s"}</span>
+    <span class="chip amber"><b>${esc(c.hard_luck || 0)}</b> hard luck</span>
+    <span class="chip rose"><b>${esc(c.soft_ride || 0)}</b> soft ride</span>
+    ${c.start ? `<span class="chip sky"><b>${esc(c.start)}</b> start</span>` : ""}
+  </div>
+</section>
+${renderContent()}`;
+  }
+
+  async function selectDate(date) {
+    state.date = date;
+    state.day = null;
+    updateNav();
+    renderDateTabs();
+    const dates = datesAsc();
+    if (!dates.includes(date)) {
+      renderEmptyDate(date);
+      return;
+    }
+    els.app.innerHTML = `<div class="loading"><div class="spinner"></div><p>Loading ${esc(shortDate(date))}…</p></div>`;
+    try {
+      state.day = await fetchJSON(`data/${date}.json`);
+    } catch (err) {
+      els.app.innerHTML = `<div class="empty"><h2>Could not load</h2><p>No data for ${esc(shortDate(date))} yet.</p></div>`;
+      return;
+    }
+    render();
+  }
+
+  async function init() {
+    els.app.innerHTML = `<div class="loading"><div class="spinner"></div><p>Loading Hard Luck…</p></div>`;
+    try {
+      await loadIndex(true);
+    } catch (err) {
+      els.app.innerHTML = `<div class="empty"><h2>Could not load Hard Luck</h2><p>Check your connection and try again.</p></div>`;
+      return;
+    }
+    state.date = defaultDate();
+    await selectDate(state.date);
+  }
+
+  function bind() {
+    els.prevDate.addEventListener("click", () => {
+      const dates = datesAsc();
+      const i = dates.indexOf(state.date);
+      if (i > 0) selectDate(dates[i - 1]);
+    });
+    els.nextDate.addEventListener("click", () => {
+      const dates = datesAsc();
+      const i = dates.indexOf(state.date);
+      if (i >= 0 && i < dates.length - 1) selectDate(dates[i + 1]);
+    });
+    els.dateInput.addEventListener("change", () => {
+      if (els.dateInput.value) selectDate(els.dateInput.value);
+    });
+    els.dateTabs.addEventListener("click", (ev) => {
+      const btn = ev.target.closest("[data-date]");
+      if (btn) selectDate(btn.getAttribute("data-date"));
+    });
+    els.app.addEventListener("click", (ev) => {
+      const btn = ev.target.closest("[data-filter]");
+      if (btn) {
+        state.filter = btn.getAttribute("data-filter");
+        render();
+      }
+    });
+    els.refresh.addEventListener("click", async () => {
+      els.refresh.disabled = true;
+      els.refresh.textContent = "…";
+      try {
+        await loadIndex(true);
+        await selectDate(state.date || defaultDate());
+        toast("Up to date");
+      } catch (err) {
+        toast("Could not refresh");
+      } finally {
+        els.refresh.disabled = false;
+        els.refresh.textContent = "⟳";
+      }
+    });
+  }
+
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+  bind();
+  init();
+})();

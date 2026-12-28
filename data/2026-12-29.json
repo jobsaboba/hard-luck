@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-28T12:15:04+00:00",
+ "counts": {
+  "flagged": 9,
+  "races": 7,
+  "hard_luck": 6,
+  "soft_ride": 0,
+  "start": 4
+ },
+ "races": [
+  {
+   "time": "17:00",
+   "meeting": "Wolverhampton",
+   "title": "Midnite, A Next Generation Betting App Apprentice Handicap",
+   "class": 5,
+   "distance": "1m 5f 219y",
+   "url": "https://www.attheraces.com/racecard/Wolverhampton/29-December-2026/1700",
+   "flagged": [
+    {
+     "number": 7,
+     "name": "Saxophonic",
+     "trainer": "D M Simcock",
+     "jockey": "Jack Dace",
+     "forecast_price": "4/1",
+     "or": 61,
+     "weight": "9-0",
+     "score": 13.05,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "prev_run": {
+      "date": "2026-12-21",
+      "course": "Wolverhampton",
+      "distance": "12F",
+      "position": 3,
+      "field_size": 12,
+      "beaten": "2\u00bc",
+      "sp": "7/1",
+      "comment": "in touch, ridden over 2f out, not much room over 1f out, third and held inside final furlong, kept on",
+      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
+     }
+    },
+    {
+     "number": 4,
+     "name": "Crackergee",
+     "trainer": "James Owen",
+     "jockey": "Oliver Hoodless",
+     "forecast_price": "13/2",
+     "or": 66,
+     "weight": "9-9",
+     "score": 6.0,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "start",
+       "label": "slow/awkward start",
+       "points": 2.5
+      }
+     ],
+     "main_flag": "start",
+     "hard_luck": false,
+     "soft_ride": false,
+     "start": true,
+     "prev_run": {
+      "date": "2026-12-14",
+      "course": "Wolverhampton",
+      "distance": "16\u00bdF",
+      "position": 7,
+      "field_size": 9,
+      "beaten": "4\u00bc",
+      "sp": "10/3 2F",
+      "comment": "slowly into stride, pushed along early to race mid-division, headway to chase leaders 2f out, weakened 1f out",
+      "race_title": "Make The Move To Midnite Handicap"
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:30",
+   "meeting": "Wolverhampton",
+   "title": "Make The Move To Midnite Handicap",
+   "class": 3,
+   "distance": "6f 20y",
+   "url": "https://www.attheraces.com/racecard/Wolverhampton/29-December-2026/1730",
+   "flagged": [
+    {
+     "number": 4,
+     "name": "Tan Rapido",
+     "trainer": "C Fellowes",
+     "jockey": "Paddy Bradley",
+     "forecast_price": "4/1",
+     "or": 83,
+     "weight": "9-2",
+     "score": 9.75,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "short of room",
+       "points": 5.0
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "prev_run": {
+      "date": "2026-12-19",
+      "course": "Wolverhampton",
+      "distance": "5F",
+      "position": 6,
+      "field_size": 8,
+      "beaten": "2",
+      "sp": "9/2",
+      "comment": "in touch with leaders, ridden inside final furlong, repeatedly short of room inside final 110yds, kept on",
+      "race_title": "Midnite Built Different Handicap"
+     }
+    }
+   ]
+  },
+  {
+   "time": "18:00",
+   "meeting": "Wolverhampton",
+   "title": "All Weather Championships Season 14 Nursery",
+   "class": 5,
+   "distance": "6f 20y",
+   "url": "https://www.attheraces.com/racecard/Wolverhampton/29-December-2026/1800",
+   "flagged": [
+    {
+     "number": 5,
+     "name": "Go Go Girl",
+     "trainer": "C G Cox",
+     "jockey": "H Crouch",
+     "forecast_price": "9/2",
+     "or": 71,
+     "weight": "9-5",
+     "score": 9.5,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "prev_run": {
+      "date": "2026-12-07",
+      "course": "Lingfield",
+      "distance": "5F",
+      "position": 3,
+      "field_size": 7,
+      "beaten": "\u00be Length",
+      "sp": "9/2",
+      "comment": "went to post early, in rear, hampered over 2f out, pushed along well over 1f out, ridden 1f out and stayed on strongly final 110yds, nearest finish",
+      "race_title": "AWC Season 14 Nursery"
+     }
+    }
+   ]
+  },
+  {
+   "time": "19:00",
+   "meeting": "Wolverhampton",
+   "title": "AWC Finals Day At Newcastle 26th March Nursery",
+   "class": 6,
+   "distance": "1m 142y",
+   "url": "https://www.attheraces.com/racecard/Wolverhampton/29-December-2026/1900",
+   "flagged": [
+    {
+     "number": 9,
+     "name": "Ten Of Clubs",
+     "trainer": "S Dixon",
+     "jockey": "Tyler Heard",
+     "forecast_price": "25/1",
+     "or": 52,
+     "weight": "8-10",
+     "score": 1.85,
+     "tier": "Possible",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "start",
+       "label": "slow/awkward start",
+       "points": 2.5
+      }
+     ],
+     "main_flag": "start",
+     "hard_luck": false,
+     "soft_ride": false,
+     "start": true,
+     "prev_run": {
+      "date": "2026-12-18",
+      "course": "Southwell",
+      "distance": "7F",
+      "position": 14,
+      "field_size": 14,
+      "beaten": "63",
+      "sp": "25/1",
+      "comment": "slowly into stride, soon detached in rear",
+      "race_title": "ARC All Weather Bonus Nursery"
+     }
+    }
+   ]
+  },
+  {
+   "time": "19:30",
+   "meeting": "Wolverhampton",
+   "title": "Midnite Ain't Your Grandad's Bookie Handicap",
+   "class": 6,
+   "distance": "5f 21y",
+   "url": "https://www.attheraces.com/racecard/Wolverhampton/29-December-2026/1930",
+   "flagged": [
+    {
+     "number": 2,
+     "name": "Carefree Dream",
+     "trainer": "J S Moore",
+     "jockey": "Edward Greatrex",
+     "forecast_price": "8/1",
+     "or": 64,
+     "weight": "9-8",
+     "score": 6.45,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "prev_run": {
+      "date": "2026-12-17",
+      "course": "Chelmsford City",
+      "distance": "6F",
+      "position": 3,
+      "field_size": 6,
+      "beaten": "3\u00bc",
+      "sp": "18/1",
+      "comment": "broke well, chased leaders, not much room over 1f out, kept on inside final furlong, no chance with winner",
+      "race_title": "ARC All Weather Bonus Handicap"
+     }
+    }
+   ]
+  },
+  {
+   "time": "20:00",
+   "meeting": "Wolverhampton",
+   "title": "ARC 1M Bonus Fillies' Handicap",
+   "class": 5,
+   "distance": "1m 142y",
+   "url": "https://www.attheraces.com/racecard/Wolverhampton/29-December-2026/2000",
+   "flagged": [
+    {
+     "number": 1,
+     "name": "Wild Dahlia",
+     "trainer": "R M Beckett",
+     "jockey": "H Crouch",
+     "forecast_price": "7/2",
+     "or": 74,
+     "weight": "9-12",
+     "score": 4.0,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "prev_run": {
+      "date": "2026-10-03",
+      "course": "Redcar",
+      "distance": "8F",
+      "position": 4,
+      "field_size": 14,
+      "beaten": "3",
+      "sp": "9/2",
+      "comment": "mid-division, headway 2f out, hampered inside final furlong, no extra",
+      "race_title": "Marske Fabrications & Engineering Straight-Mile Series Final Handicap"
+     }
+    }
+   ]
+  },
+  {
+   "time": "20:30",
+   "meeting": "Wolverhampton",
+   "title": "Midnite: Built For 2026 Not 2006 Handicap",
+   "class": 5,
+   "distance": "1m 1f 104y",
+   "url": "https://www.attheraces.com/racecard/Wolverhampton/29-December-2026/2030",
+   "flagged": [
+    {
+     "number": 1,
+     "name": "King's Hand",
+     "trainer": "J Parr",
+     "jockey": "L Morris",
+     "forecast_price": "6/1",
+     "or": 74,
+     "weight": "9-10",
+     "score": 9.11,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 3.38
+      },
+      {
+       "kind": "start",
+       "label": "slow/awkward start",
+       "points": 1.88
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": true,
+     "prev_run": {
+      "date": "2026-12-09",
+      "course": "Lingfield",
+      "distance": "10F",
+      "position": 8,
+      "field_size": 12,
+      "beaten": "4",
+      "sp": "8/1",
+      "comment": "slowly away, took keen hold, held up in rear, ridden 2f out, some headway when not clear run entering final furlong, kept on same pace",
+      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
+     }
+    },
+    {
+     "number": 4,
+     "name": "Mr Nugget",
+     "trainer": "D M Simcock",
+     "jockey": "Rowan Scott",
+     "forecast_price": "9/2",
+     "or": 70,
+     "weight": "9-6",
+     "score": 9.05,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "start",
+       "label": "slow/awkward start",
+       "points": 2.5
+      }
+     ],
+     "main_flag": "start",
+     "hard_luck": false,
+     "soft_ride": false,
+     "start": true,
+     "prev_run": {
+      "date": "2026-12-15",
+      "course": "Wolverhampton",
+      "distance": "8\u00bdF",
+      "position": 4,
+      "field_size": 7,
+      "beaten": "5\u00bd",
+      "sp": "4/1",
+      "comment": "slowly away, held up in rear, kept on final 110 yards, went fourth final strides, never on terms",
+      "race_title": "AWC Apprentice Handicap"
+     }
+    }
+   ]
+  }
+ ]
+}

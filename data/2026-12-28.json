@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T12:15:04+00:00",
+ "counts": {
+  "flagged": 7,
+  "races": 5,
+  "hard_luck": 3,
+  "soft_ride": 1,
+  "start": 3
+ },
+ "races": [
+  {
+   "time": "14:50",
+   "meeting": "Southwell",
+   "title": "AWC Finals Day At Newcastle 26th March Nursery",
+   "class": 4,
+   "distance": "1m 13y",
+   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1450",
+   "flagged": [
+    {
+     "number": 8,
+     "name": "Arlecchino's Moon",
+     "trainer": "M D I Usher",
+     "jockey": "L Morris",
+     "forecast_price": "12/1",
+     "or": 67,
+     "weight": "8-9",
+     "score": 8.75,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "start",
+       "label": "slow/awkward start",
+       "points": 2.5
+      }
+     ],
+     "main_flag": "start",
+     "hard_luck": false,
+     "soft_ride": false,
+     "start": true,
+     "prev_run": {
+      "date": "2026-11-18",
+      "course": "Kmp",
+      "distance": "8F",
+      "position": 2,
+      "field_size": 11,
+      "beaten": "1",
+      "sp": "14/1",
+      "comment": "slowly into stride towards rear, ridden over 2f out, switched left for clear run inside final furlong, headway towards finish, took second post",
+      "race_title": "Unibet's New VAR Goal Guarantee Nursery"
+     }
+    },
+    {
+     "number": 7,
+     "name": "Afif (FR)",
+     "trainer": "J & T Gosden",
+     "jockey": "Tyler Heard",
+     "forecast_price": "7/1",
+     "or": 69,
+     "weight": "8-11",
+     "score": 7.8,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "start",
+       "label": "slow/awkward start",
+       "points": 2.5
+      }
+     ],
+     "main_flag": "start",
+     "hard_luck": false,
+     "soft_ride": false,
+     "start": true,
+     "prev_run": {
+      "date": "2026-12-14",
+      "course": "Lingfield",
+      "distance": "8F",
+      "position": 3,
+      "field_size": 7,
+      "beaten": "1\u00bd",
+      "sp": "2/1 JF",
+      "comment": "slowly into stride and outpaced, in rear, headway over 2f out, stayed on inside final furlong, nearest finish",
+      "race_title": "All-Weather Championships Nursery"
+     }
+    }
+   ]
+  },
+  {
+   "time": "16:30",
+   "meeting": "Southwell",
+   "title": "ARC All Weather Bonus Handicap",
+   "class": 5,
+   "distance": "7f 14y",
+   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1630",
+   "flagged": [
+    {
+     "number": 10,
+     "name": "Shahik",
+     "trainer": "P T Midgley",
+     "jockey": "Edward Greatrex",
+     "forecast_price": "150/1",
+     "or": 65,
+     "weight": "9-5",
+     "score": 3.7,
+     "tier": "Probable",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "soft_ride",
+       "label": "eased late last time",
+       "points": 1.0
+      }
+     ],
+     "main_flag": "soft_ride",
+     "hard_luck": false,
+     "soft_ride": true,
+     "start": false,
+     "prev_run": {
+      "date": "2026-07-14",
+      "course": "Beverley",
+      "distance": "7\u00bdF",
+      "position": 8,
+      "field_size": 8,
+      "beaten": "99",
+      "sp": "50/1",
+      "comment": "midfield, ridden over 3f out, no response, eased 2f out",
+      "race_title": "Racing Again On Monday Evening Handicap"
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:00",
+   "meeting": "Southwell",
+   "title": "Midnite Are Upping The Betting Game Handicap",
+   "class": 4,
+   "distance": "2m 102y",
+   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1700",
+   "flagged": [
+    {
+     "number": 1,
+     "name": "Codiak (IRE)",
+     "trainer": "E Bethell",
+     "jockey": "Billy Loughnane",
+     "forecast_price": "5/1",
+     "or": 86,
+     "weight": "10-3",
+     "score": 1.75,
+     "tier": "Possible",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "start",
+       "label": "slow/awkward start",
+       "points": 2.5
+      }
+     ],
+     "main_flag": "start",
+     "hard_luck": false,
+     "soft_ride": false,
+     "start": true,
+     "prev_run": {
+      "date": "2026-11-24",
+      "course": "Wolverhampton",
+      "distance": "14F",
+      "position": 7,
+      "field_size": 9,
+      "beaten": "9\u00bd",
+      "sp": "4/1",
+      "comment": "early to post wearing hood and mounted on course, slowly into stride, towards rear, headway 3f out, ridden 2f out, no further impression 1f out",
+      "race_title": "Midnite Built Different Handicap"
+     }
+    }
+   ]
+  },
+  {
+   "time": "17:30",
+   "meeting": "Southwell",
+   "title": "Midnite A Next Generation Betting App Handicap",
+   "class": 6,
+   "distance": "6f 16y",
+   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1730",
+   "flagged": [
+    {
+     "number": 9,
+     "name": "Cosmic Bond",
+     "trainer": "D Shaw",
+     "jockey": "Faye McManoman",
+     "forecast_price": "33/1",
+     "or": 53,
+     "weight": "8-11",
+     "score": 6.05,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "prev_run": {
+      "date": "2026-12-17",
+      "course": "Chelmsford City",
+      "distance": "6F",
+      "position": 4,
+      "field_size": 6,
+      "beaten": "7",
+      "sp": "66/1",
+      "comment": "in rear, hampered on inside over 1f out, no impression",
+      "race_title": "ARC All Weather Bonus Handicap"
+     }
+    }
+   ]
+  },
+  {
+   "time": "18:00",
+   "meeting": "Southwell",
+   "title": "Midnite A Next Generation Betting App Handicap",
+   "class": 6,
+   "distance": "6f 16y",
+   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1800",
+   "flagged": [
+    {
+     "number": 6,
+     "name": "Delagate This Lord",
+     "trainer": "S Hanlon",
+     "jockey": "Conor Whiteley",
+     "forecast_price": "5/2",
+     "or": 59,
+     "weight": "9-3",
+     "score": 9.5,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "prev_run": {
+      "date": "2026-12-03",
+      "course": "Southwell",
+      "distance": "6F",
+      "position": 2,
+      "field_size": 8,
+      "beaten": "\u00bd Length",
+      "sp": "14/1",
+      "comment": "wore hood and went early to post, held up in rear, switched right for running room but hampered over 2f out, soon ridden and switched left for clear run, every chance inside final furlong, held by winner close home",
+      "race_title": "Midnite Its Actually Pretty Good Handicap"
+     }
+    },
+    {
+     "number": 5,
+     "name": "Son Of Astar",
+     "trainer": "A W Carroll",
+     "jockey": "David Probert",
+     "forecast_price": "10/1",
+     "or": 60,
+     "weight": "9-4",
+     "score": 5.25,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "stumbled",
+       "points": 3.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "prev_run": {
+      "date": "2026-12-26",
+      "course": "Wolverhampton",
+      "distance": "5F",
+      "position": 6,
+      "field_size": 6,
+      "beaten": "8\u00be",
+      "sp": "14/1",
+      "comment": "reared slightly start, in rear and always outpaced, weakened inside final furlong",
+      "race_title": "Midnite Ain't Your Grandad's Bookie Handicap"
+     }
+    }
+   ]
+  }
+ ]
+}

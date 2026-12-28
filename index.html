@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hard Luck — No clear run · soft ride</title>
+<meta name="description" content="UK all-weather handicap runners flagged with hard-luck / no clear run or soft-ride signals last time out.">
+<meta name="theme-color" content="#070b14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Hard Luck">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-icon" src="icons/icon-192.png" alt="" width="42" height="42">
+      <div class="brand-text">
+        <h1>Hard Luck</h1>
+        <p>No clear run · soft ride</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="refreshBtn" class="icon-btn" type="button" title="Refresh" aria-label="Refresh">⟳</button>
+    </div>
+  </header>
+
+  <section class="toolbar" aria-label="Date navigation">
+    <button id="prevDate" class="nav-btn" type="button" aria-label="Older date">‹</button>
+    <label class="date-wrap">
+      <span class="date-label">Showing</span>
+      <input id="dateInput" type="date" aria-label="Choose date">
+    </label>
+    <button id="nextDate" class="nav-btn" type="button" aria-label="Newer date">›</button>
+  </section>
+
+  <div id="dateTabs" class="date-tabs" aria-label="Available dates"></div>
+
+  <main id="app">
+    <div class="loading"><div class="spinner"></div><p>Loading Hard Luck…</p></div>
+  </main>
+
+  <footer class="footer">
+    <p>© davecourt · ver 1 · Dave Court</p>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
