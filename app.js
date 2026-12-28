@@ -60,7 +60,10 @@
       return `<span class="resbox ${cls}" title="Finishing position">${esc(ordinal(pos))}</span>`;
     }
     const st = ((r && r.result_status) || "").trim();
-    if (st) return `<span class="resbox st">${esc(st)}</span>`;
+    if (st) {
+      const cls = st === "NR" ? "st nr" : "st";
+      return `<span class="resbox ${cls}" title="${st === "NR" ? "Non-runner" : "Result status"}">${esc(st)}</span>`;
+    }
     return `<span class="resbox pending" title="Result not in yet">–</span>`;
   }
 

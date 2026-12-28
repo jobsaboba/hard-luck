@@ -84,6 +84,7 @@ button,input{font:inherit}
 .resbox.r3{background:var(--amber-bg);border-color:var(--amber-line);color:var(--amber2)}
 .resbox.rx{background:rgba(255,255,255,.045);border-color:var(--line);color:var(--ink)}
 .resbox.st{background:var(--amber-bg);border-color:var(--amber-line);color:var(--amber2)}
+.resbox.nr{background:var(--rose-bg);border-color:var(--rose-line);color:#fecdd3}
 .flag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
 .flag-pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:750;border-radius:999px;padding:3px 8px;border:1px solid transparent;line-height:1.35}
 .flag-pill.hard_luck{background:var(--amber-bg);border-color:var(--amber-line);color:var(--amber2)}

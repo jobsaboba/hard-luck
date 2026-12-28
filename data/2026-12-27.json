@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-28T12:39:08+00:00",
+ "generated": "2026-12-28T12:54:00+00:00",
  "counts": {
   "flagged": 9,
   "races": 5,
@@ -31,6 +31,7 @@
      "result_pos": 8,
      "result_beaten": "1\u00bc",
      "result_sp": "50/1",
+     "result_status": "",
      "flags": [
       {
        "kind": "start",
@@ -68,6 +69,7 @@
      "result_pos": 3,
      "result_beaten": "hd",
      "result_sp": "14/1",
+     "result_status": "",
      "flags": [
       {
        "kind": "hard_luck",
@@ -105,6 +107,7 @@
      "result_pos": 9,
      "result_beaten": "1\u00be",
      "result_sp": "50/1",
+     "result_status": "",
      "flags": [
       {
        "kind": "start",
@@ -152,6 +155,7 @@
      "result_pos": 10,
      "result_beaten": "17",
      "result_sp": "80/1",
+     "result_status": "",
      "flags": [
       {
        "kind": "start",
@@ -199,6 +203,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
+     "result_status": "",
      "flags": [
       {
        "kind": "start",
@@ -246,6 +251,7 @@
      "result_pos": 2,
      "result_beaten": "\u00bd",
      "result_sp": "50/1",
+     "result_status": "",
      "flags": [
       {
        "kind": "hard_luck",
@@ -283,6 +289,7 @@
      "result_pos": 4,
      "result_beaten": "nk",
      "result_sp": "13/2",
+     "result_status": "",
      "flags": [
       {
        "kind": "start",
@@ -330,6 +337,7 @@
      "result_pos": 3,
      "result_beaten": "shd",
      "result_sp": "15/8 2Fav",
+     "result_status": "",
      "flags": [
       {
        "kind": "hard_luck",
@@ -367,6 +375,7 @@
      "result_pos": 6,
      "result_beaten": "1\u00bc",
      "result_sp": "50/1",
+     "result_status": "",
      "flags": [
       {
        "kind": "start",

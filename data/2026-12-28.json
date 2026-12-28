@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T12:39:08+00:00",
+ "generated": "2026-12-28T12:54:00+00:00",
  "counts": {
   "flagged": 7,
   "races": 5,
@@ -31,6 +31,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
+     "result_status": "",
      "flags": [
       {
        "kind": "start",
@@ -68,6 +69,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
+     "result_status": "",
      "flags": [
       {
        "kind": "start",
@@ -124,6 +126,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
+     "result_status": "",
      "flags": [
       {
        "kind": "soft_ride",
@@ -171,6 +174,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
+     "result_status": "",
      "flags": [
       {
        "kind": "start",
@@ -218,6 +222,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
+     "result_status": "",
      "flags": [
       {
        "kind": "hard_luck",
@@ -274,6 +279,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
+     "result_status": "NR",
      "flags": [
       {
        "kind": "hard_luck",
@@ -320,6 +326,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
+     "result_status": "NR",
      "flags": [
       {
        "kind": "hard_luck",

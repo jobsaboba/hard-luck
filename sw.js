@@ -1,5 +1,5 @@
 /* Hard Luck — app shell + network-first data with offline fallback */
-const CACHE = "hl-v2";
+const CACHE = "hl-v3";
 const SHELL = [
   "./",
   "./index.html",
