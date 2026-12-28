@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-28T20:57:11+00:00",
+ "generated": "2026-12-28T21:01:23+00:00",
  "counts": {
   "flagged": 3,
   "races": 3,
@@ -26,7 +26,7 @@
      "forecast_price": "4/1",
      "or": 61,
      "weight": "9-0",
-     "score": 13.05,
+     "score": 14.05,
      "tier": "Standout",
      "result_pos": null,
      "result_beaten": "",
