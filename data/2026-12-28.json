@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T15:11:53+00:00",
+ "generated": "2026-12-28T15:32:28+00:00",
  "counts": {
   "flagged": 3,
   "races": 3,
@@ -53,6 +53,8 @@
       "beaten": "99",
       "sp": "50/1",
       "comment": "midfield, ridden over 3f out, no response, eased 2f out",
+      "rp_comment": "",
+      "rp_analysis": "",
       "race_title": "Racing Again On Monday Evening Handicap"
      }
     }
@@ -101,6 +103,8 @@
       "beaten": "9\u00bd",
       "sp": "4/1",
       "comment": "early to post wearing hood and mounted on course, slowly into stride, towards rear, headway 3f out, ridden 2f out, no further impression 1f out",
+      "rp_comment": "",
+      "rp_analysis": "",
       "race_title": "Midnite Built Different Handicap"
      }
     }
@@ -158,6 +162,8 @@
       "beaten": "7",
       "sp": "66/1",
       "comment": "in rear, hampered on inside over 1f out, no impression",
+      "rp_comment": "",
+      "rp_analysis": "",
       "race_title": "ARC All Weather Bonus Handicap"
      }
     }

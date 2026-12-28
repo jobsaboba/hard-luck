@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-28T15:11:53+00:00",
+ "generated": "2026-12-28T15:32:28+00:00",
  "counts": {
   "flagged": 7,
   "races": 5,
@@ -53,6 +53,8 @@
       "beaten": "2\u00bc",
       "sp": "7/1",
       "comment": "in touch, ridden over 2f out, not much room over 1f out, third and held inside final furlong, kept on",
+      "rp_comment": "In touch, not clear run over 1f out, kept on but no extra inside final furlong",
+      "rp_analysis": "Saxophonic didn't get a clear run at things early in the straight but lacked a punch in the finish once in the open. A winner over 2m last time, he probably wants a staying trip now.",
       "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
      }
     },
@@ -91,6 +93,8 @@
       "beaten": "4\u00bc",
       "sp": "10/3 2F",
       "comment": "slowly into stride, pushed along early to race mid-division, headway to chase leaders 2f out, weakened 1f out",
+      "rp_comment": "Taken down early, slowly away, never better than midfield",
+      "rp_analysis": "Crackergee, off since September, failed to justify his position in the market on this stable debut. He'll likely come good at some point. [Richard Young]",
       "race_title": "Make The Move To Midnite Handicap"
      }
     }
@@ -139,6 +143,8 @@
       "beaten": "2",
       "sp": "9/2",
       "comment": "in touch with leaders, ridden inside final furlong, repeatedly short of room inside final 110yds, kept on",
+      "rp_comment": "In touch, bit short of room from over 1f out, weakened final 110yds (stewards reported gelding from distance approaching and inside final furlong raced in restricted room)",
+      "rp_analysis": "Tan Rapido, another stepping up in grade, had a nice tow but didn't have much of a gap to run into between the runner-up and the rail in the straight and perhaps he held back a bit. [Steffan Edwards]",
       "race_title": "Midnite Built Different Handicap"
      }
     }
@@ -160,7 +166,7 @@
      "forecast_price": "8/1",
      "or": 64,
      "weight": "9-8",
-     "score": 6.45,
+     "score": 7.2,
      "tier": "Strong",
      "result_pos": null,
      "result_beaten": "",
@@ -187,6 +193,8 @@
       "beaten": "3\u00bc",
       "sp": "18/1",
       "comment": "broke well, chased leaders, not much room over 1f out, kept on inside final furlong, no chance with winner",
+      "rp_comment": "Prominent, ridden and every chance over 1f out, no extra final 110yds",
+      "rp_analysis": "Carefree Dream, an infrequent winner, had every chance back on AW following a short break. She doesn't look to have much in hand of her mark. Her rider was banned three days for careless.",
       "race_title": "ARC All Weather Bonus Handicap"
      }
     }
@@ -208,7 +216,7 @@
      "forecast_price": "7/2",
      "or": 74,
      "weight": "9-12",
-     "score": 4.0,
+     "score": 5.0,
      "tier": "Strong",
      "result_pos": null,
      "result_beaten": "",
@@ -235,6 +243,8 @@
       "beaten": "3",
       "sp": "9/2",
       "comment": "mid-division, headway 2f out, hampered inside final furlong, no extra",
+      "rp_comment": "Towards rear, headway over 3f out, hung right over 1f out, slightly hampered and weakened inside final 110yds",
+      "rp_analysis": "Wild Dahlia turned in a good effort and, though it likely didn't affect the result, was done no favours inside the last. She isn't fully exposed and can likely do better.",
       "race_title": "Marske Fabrications & Engineering Straight-Mile Series Final Handicap"
      }
     }
@@ -249,49 +259,6 @@
    "url": "https://www.attheraces.com/racecard/Wolverhampton/29-December-2026/2030",
    "flagged": [
     {
-     "number": 1,
-     "name": "King's Hand",
-     "trainer": "J Parr",
-     "jockey": "L Morris",
-     "forecast_price": "6/1",
-     "or": 74,
-     "weight": "9-10",
-     "score": 9.11,
-     "tier": "Standout",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "flags": [
-      {
-       "kind": "hard_luck",
-       "label": "denied a run / checked / hampered",
-       "points": 3.38
-      },
-      {
-       "kind": "start",
-       "label": "slow/awkward start",
-       "points": 1.88
-      }
-     ],
-     "main_flag": "hard_luck",
-     "hard_luck": true,
-     "soft_ride": false,
-     "start": true,
-     "video_review": null,
-     "prev_run": {
-      "date": "2026-12-09",
-      "course": "Lingfield",
-      "distance": "10F",
-      "position": 8,
-      "field_size": 12,
-      "beaten": "4",
-      "sp": "8/1",
-      "comment": "slowly away, took keen hold, held up in rear, ridden 2f out, some headway when not clear run entering final furlong, kept on same pace",
-      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
-     }
-    },
-    {
      "number": 4,
      "name": "Mr Nugget",
      "trainer": "D M Simcock",
@@ -299,7 +266,7 @@
      "forecast_price": "9/2",
      "or": 70,
      "weight": "9-6",
-     "score": 9.05,
+     "score": 10.3,
      "tier": "Standout",
      "result_pos": null,
      "result_beaten": "",
@@ -326,7 +293,59 @@
       "beaten": "5\u00bd",
       "sp": "4/1",
       "comment": "slowly away, held up in rear, kept on final 110 yards, went fourth final strides, never on terms",
+      "rp_comment": "Dwelt start, in rear, ran on inside final furlong, went fourth final strides (jockey said gelding was slowly away)",
+      "rp_analysis": "Mr Nugget was slowly away and didn't get the solid pace up front that he needs.",
       "race_title": "AWC Apprentice Handicap"
+     }
+    },
+    {
+     "number": 1,
+     "name": "King's Hand",
+     "trainer": "J Parr",
+     "jockey": "L Morris",
+     "forecast_price": "6/1",
+     "or": 74,
+     "weight": "9-10",
+     "score": 9.85,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "short of room",
+       "points": 2.31
+      },
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 2.08
+      },
+      {
+       "kind": "start",
+       "label": "slow/awkward start",
+       "points": 1.15
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": true,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-09",
+      "course": "Lingfield",
+      "distance": "10F",
+      "position": 8,
+      "field_size": 12,
+      "beaten": "4",
+      "sp": "8/1",
+      "comment": "slowly away, took keen hold, held up in rear, ridden 2f out, some headway when not clear run entering final furlong, kept on same pace",
+      "rp_comment": "Dwelt start, in rear, headway on inner over 1f out, bit short of room, hung left and weakened inside final furlong (jockey said gelding hung left-handed and was denied a clear run inside final furlong)",
+      "rp_analysis": "",
+      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
      }
     }
    ]
