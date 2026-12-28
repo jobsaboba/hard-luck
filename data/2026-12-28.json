@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T12:54:00+00:00",
+ "generated": "2026-12-28T14:02:38+00:00",
  "counts": {
   "flagged": 7,
   "races": 5,
@@ -279,7 +279,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
-     "result_status": "NR",
+     "result_status": "",
      "flags": [
       {
        "kind": "hard_luck",
@@ -326,7 +326,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
-     "result_status": "NR",
+     "result_status": "",
      "flags": [
       {
        "kind": "hard_luck",
