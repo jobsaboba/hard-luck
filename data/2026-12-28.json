@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T15:38:07+00:00",
+ "generated": "2026-12-28T16:50:26+00:00",
  "counts": {
   "flagged": 11,
   "races": 5,
@@ -288,9 +288,9 @@
      "weight": "9-5",
      "score": 3.7,
      "tier": "Probable",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
+     "result_pos": 11,
+     "result_beaten": "87",
+     "result_sp": "100/1",
      "result_status": "",
      "flags": [
       {
