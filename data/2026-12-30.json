@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-29T17:20:25+00:00",
+ "generated": "2026-12-29T17:50:46+00:00",
  "counts": {
   "flagged": 9,
   "races": 5,
@@ -60,7 +60,7 @@
       "rp_analysis": "Grand Traverse has taken well to the blinkers and would have been closer with a clear run. He's fairly treated.",
       "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
      },
-     "stake": 0.12,
+     "stake": 0.11,
      "odds_used": "4/1",
      "odds_dec": 5.0,
      "odds_source": "Bet365",
@@ -108,7 +108,7 @@
       "rp_analysis": "Hassaniya, previously trained in Ireland, didn't really settle in front. [Steffan Edwards]",
       "race_title": "AWC Season 14 Has Begun Handicap"
      },
-     "stake": 0.12,
+     "stake": 0.11,
      "odds_used": "16/1",
      "odds_dec": 17.0,
      "odds_source": "Bet365",
@@ -156,7 +156,7 @@
       "rp_analysis": "Lord Capulet, up 5lb for his C&D win in September (today's winner in second), didn't last out in this higher grade having set a good gallop. [Steffan Edwards]",
       "race_title": "All-Weather Championship Is Back Handicap"
      },
-     "stake": 0.12,
+     "stake": 0.11,
      "odds_used": "17/2",
      "odds_dec": 9.5,
      "odds_source": "Bet365",
@@ -216,7 +216,7 @@
       "rp_analysis": "",
       "race_title": "AW Trials Day At Newcastle 13th Feb Handicap"
      },
-     "stake": 0.12,
+     "stake": 0.11,
      "odds_used": "12/1",
      "odds_dec": 13.0,
      "odds_source": "Bet365",
@@ -264,7 +264,7 @@
       "rp_analysis": "Battle Borne reportedly endured a slipped saddle.",
       "race_title": ""
      },
-     "stake": 0.12,
+     "stake": 0.11,
      "odds_used": "10/3",
      "odds_dec": 4.33,
      "odds_source": "Bet365",
@@ -324,7 +324,7 @@
       "rp_analysis": "Ephron ran respectably but was another who was probably found out by the lack of pace. [Richard Young]",
       "race_title": "AWC Finals Day At Newcastle 26th March Handicap"
      },
-     "stake": 0.12,
+     "stake": 0.11,
      "odds_used": "10/3",
      "odds_dec": 4.33,
      "odds_source": "Bet365",
@@ -384,7 +384,7 @@
       "rp_analysis": "",
       "race_title": "Midnite:Built For 2026 Not 2006 Handicap"
      },
-     "stake": 0.12,
+     "stake": 0.11,
      "odds_used": "16/1",
      "odds_dec": 17.0,
      "odds_source": "Bet365",
@@ -432,7 +432,7 @@
       "rp_analysis": "",
       "race_title": "Midnite Built Different Handicap"
      },
-     "stake": 0.12,
+     "stake": 0.11,
      "odds_used": "6/1",
      "odds_dec": 7.0,
      "odds_source": "Bet365",
@@ -492,7 +492,7 @@
       "rp_analysis": "",
       "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
      },
-     "stake": 0.12,
+     "stake": 0.11,
      "odds_used": "25/1",
      "odds_dec": 26.0,
      "odds_source": "Bet365",
@@ -504,11 +504,11 @@
   }
  ],
  "bank": {
-  "open": 11.55,
-  "now": 11.55,
+  "open": 11.43,
+  "now": 11.43,
   "pl": 0.0,
-  "stake": 0.12,
-  "staked": 1.08,
+  "stake": 0.11,
+  "staked": 0.99,
   "pending": 9,
   "settled": 0,
   "wins": 0,
