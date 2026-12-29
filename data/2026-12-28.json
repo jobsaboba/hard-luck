@@ -1,13 +1,13 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T21:36:00+00:00",
+ "generated": "2026-12-29T15:00:47+00:00",
  "counts": {
   "flagged": 6,
   "races": 4,
   "hard_luck": 6,
   "soft_ride": 0,
   "start": 0,
-  "video_reviewed": 1
+  "video_reviewed": 0
  },
  "races": [
   {
@@ -322,16 +322,7 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
-     "video_review": {
-      "early_position": "rear",
-      "late_trend": "one_paced",
-      "pace_change": "same",
-      "trouble": "unclear",
-      "ride_style": "ridden_out",
-      "notes": "Held up in rear and never landed a blow; the reported hampering on the inside over 1f out is not clearly confirmed from the replay angle. No late surge \u2014 not a strong hard-luck confirmation.",
-      "confidence": "medium",
-      "reviewed_at": "2026-12-28T12:38:57"
-     },
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-17",
       "course": "Chelmsford City",

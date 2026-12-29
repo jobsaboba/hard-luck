@@ -1,13 +1,13 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-28T21:36:00+00:00",
+ "generated": "2026-12-29T15:00:47+00:00",
  "counts": {
-  "flagged": 3,
-  "races": 3,
-  "hard_luck": 3,
+  "flagged": 4,
+  "races": 4,
+  "hard_luck": 4,
   "soft_ride": 0,
   "start": 0,
-  "video_reviewed": 3
+  "video_reviewed": 0
  },
  "races": [
   {
@@ -46,16 +46,7 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
-     "video_review": {
-      "early_position": "midfield",
-      "late_trend": "one_paced",
-      "pace_change": "quickening",
-      "trouble": "short_of_room",
-      "ride_style": "ridden_out",
-      "notes": "Not clear run over 1f out (ATR/RP). Contact sheets show the inside hold-up group short of space before Saxophonic kept on for third; moderate hard-luck confirmation, no clear winning run.",
-      "confidence": "medium",
-      "reviewed_at": "2026-12-28T20:35:19"
-     },
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-21",
       "course": "Wolverhampton",
@@ -115,16 +106,7 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
-     "video_review": {
-      "early_position": "prominent",
-      "late_trend": "one_paced",
-      "pace_change": "same",
-      "trouble": "short_of_room",
-      "ride_style": "ridden_out",
-      "notes": "Repeatedly short of room inside final 110yds (ATR/RP; stewards mentioned too). Contact sheets confirm a congested finish with no clean run opening; hard-luck confirmed, medium confidence.",
-      "confidence": "medium",
-      "reviewed_at": "2026-12-28T20:35:19"
-     },
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-19",
       "course": "Wolverhampton",
@@ -141,6 +123,66 @@
      "stake": 0.12,
      "odds_used": "4/1",
      "odds_dec": 5.0,
+     "odds_source": "Bet365",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "19:30",
+   "meeting": "Wolverhampton",
+   "title": "Midnite Ain't Your Grandad's Bookie Handicap",
+   "class": 6,
+   "distance": "5f 21y",
+   "url": "https://www.attheraces.com/racecard/Wolverhampton/29-December-2026/1930",
+   "runners": 7,
+   "places": 2,
+   "flagged": [
+    {
+     "number": 2,
+     "name": "Carefree Dream",
+     "trainer": "J S Moore",
+     "jockey": "Edward Greatrex",
+     "forecast_price": "8/1",
+     "or": 64,
+     "weight": "9-8",
+     "score": 7.2,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 2,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-17",
+      "course": "Chelmsford City",
+      "distance": "6F",
+      "position": 3,
+      "field_size": 6,
+      "beaten": "3\u00bc",
+      "sp": "18/1",
+      "comment": "broke well, chased leaders, not much room over 1f out, kept on inside final furlong, no chance with winner",
+      "rp_comment": "Prominent, ridden and every chance over 1f out, no extra final 110yds",
+      "rp_analysis": "Carefree Dream, an infrequent winner, had every chance back on AW following a short break. She doesn't look to have much in hand of her mark. Her rider was banned three days for careless.",
+      "race_title": "ARC All Weather Bonus Handicap"
+     },
+     "stake": 0.12,
+     "odds_used": "13/2",
+     "odds_dec": 7.5,
      "odds_source": "Bet365",
      "pp_mult": null,
      "pp_return": null,
@@ -189,16 +231,7 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
-     "video_review": {
-      "early_position": "rear",
-      "late_trend": "one_paced",
-      "pace_change": "same",
-      "trouble": "short_of_room",
-      "ride_style": "ridden_out",
-      "notes": "Slow start left him in rear; short of room entering final furlong per ATR/RP, and the contact sheet shows the hold-up group crowded late. Some late headway but no clear winning opening \u2014 hard-luck flag plausible, medium confidence.",
-      "confidence": "medium",
-      "reviewed_at": "2026-12-28T20:35:19"
-     },
+     "video_review": null,
      "prev_run": {
       "date": "2026-12-09",
       "course": "Lingfield",
@@ -228,8 +261,8 @@
   "now": 11.67,
   "pl": 0.0,
   "stake": 0.12,
-  "staked": 0.36,
-  "pending": 3,
+  "staked": 0.48,
+  "pending": 4,
   "settled": 0,
   "wins": 0,
   "places": 0,
