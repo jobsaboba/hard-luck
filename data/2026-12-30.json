@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-29T16:57:07+00:00",
+ "generated": "2026-12-29T17:01:54+00:00",
  "counts": {
   "flagged": 9,
   "races": 5,
@@ -217,9 +217,9 @@
       "race_title": "AW Trials Day At Newcastle 13th Feb Handicap"
      },
      "stake": 0.12,
-     "odds_used": "14/1",
-     "odds_dec": 15.0,
-     "odds_source": "card",
+     "odds_used": "12/1",
+     "odds_dec": 13.0,
+     "odds_source": "Bet365",
      "pp_mult": null,
      "pp_return": null,
      "pnl": null
@@ -265,9 +265,9 @@
       "race_title": ""
      },
      "stake": 0.12,
-     "odds_used": "5/1",
-     "odds_dec": 6.0,
-     "odds_source": "card",
+     "odds_used": "10/3",
+     "odds_dec": 4.33,
+     "odds_source": "Bet365",
      "pp_mult": null,
      "pp_return": null,
      "pnl": null
@@ -493,9 +493,9 @@
       "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
      },
      "stake": 0.12,
-     "odds_used": "20/1",
-     "odds_dec": 21.0,
-     "odds_source": "card",
+     "odds_used": "25/1",
+     "odds_dec": 26.0,
+     "odds_source": "Bet365",
      "pp_mult": null,
      "pp_return": null,
      "pnl": null
