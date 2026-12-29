@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-29T20:50:20+00:00",
+ "generated": "2026-12-29T21:03:22+00:00",
  "counts": {
-  "flagged": 9,
+  "flagged": 10,
   "races": 5,
-  "hard_luck": 9,
+  "hard_luck": 10,
   "soft_ride": 0,
   "start": 0,
   "video_reviewed": 0
@@ -286,7 +286,7 @@
    "flagged": [
     {
      "number": 5,
-     "name": "Ephron",
+     "name": "Ephron (IRE)",
      "trainer": "G Tutty",
      "jockey": "Conor Whiteley",
      "forecast_price": "9/2",
@@ -380,13 +380,61 @@
       "beaten": "5",
       "sp": "9/1",
       "comment": "midfield, headway when not clear run 2f out, ran on to challenge between rivals inside final furlong, never nearer",
-      "rp_comment": "",
+      "rp_comment": "In touch, not clear run and lost position over 1f out, kept on inside final furlong",
       "rp_analysis": "",
       "race_title": "Midnite:Built For 2026 Not 2006 Handicap"
      },
      "stake": 0.11,
      "odds_used": "16/1",
      "odds_dec": 17.0,
+     "odds_source": "Bet365",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    },
+    {
+     "number": 1,
+     "name": "Mythical Phoenix",
+     "trainer": "Miss J A Camacho",
+     "jockey": "Tom Kiely-Marshall",
+     "forecast_price": "11/2",
+     "or": 75,
+     "weight": "9-9",
+     "score": 5.85,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "short of room",
+       "points": 4.0
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-18",
+      "course": "Newcastle",
+      "distance": "6F",
+      "position": 2,
+      "field_size": 7,
+      "beaten": "hd",
+      "sp": "4/1",
+      "comment": "mounted in chute, went to post early, tracked leaders, pushed along 2f out, went second 1f out, pressed leader inside final furlong, stayed on and just denied towards finish",
+      "rp_comment": "Taken down early, dwelt start, prominent early, in touch after 2f, bit short of room when headway over 1f out, pressed winner inside final 110yds, just failed",
+      "rp_analysis": "Mythical Phoenix, up 3lb for his C&D success, came there with a strong challenge but the line came a touch too soon. He continues in good form and should be able to win again.",
+      "race_title": "Make The Move To Midnite Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "11/2",
+     "odds_dec": 6.5,
      "odds_source": "Bet365",
      "pp_mult": null,
      "pp_return": null,
@@ -400,7 +448,7 @@
      "forecast_price": "4/1",
      "or": 69,
      "weight": "9-3",
-     "score": 2.7,
+     "score": 3.6,
      "tier": "Strong",
      "result_pos": null,
      "result_beaten": "",
@@ -411,7 +459,7 @@
       {
        "kind": "hard_luck",
        "label": "denied a run / checked / hampered",
-       "points": 2.7
+       "points": 2.32
       }
      ],
      "main_flag": "hard_luck",
@@ -428,8 +476,8 @@
       "beaten": "shd",
       "sp": "9/2",
       "comment": "fly jumped start, in rear, pushed along and squeezed through on stands rail 1f out, strong run over 110yds out, led post",
-      "rp_comment": "",
-      "rp_analysis": "",
+      "rp_comment": "Flyjumped start, in rear, headway but bumped when against near rail under 2f out, ridden inside final furlong, led final strides",
+      "rp_analysis": "JUSTMYLUCK, up 4lb, overcame an awkward start and a bump to complete the hat-trick. Securing another career best, he'll be of interest when next seen. Lion's House was beaten by stablemate JUSTMYLUCK over C&D last Saturday, and couldn't get his revenge on revised terms.",
       "race_title": "Midnite Built Different Handicap"
      },
      "stake": 0.11,
@@ -488,7 +536,7 @@
       "beaten": "5\u00bd",
       "sp": "25/1",
       "comment": "half reared start, held up towards rear, never involved",
-      "rp_comment": "",
+      "rp_comment": "In rear, some headway over 1f out, weakened inside final furlong",
       "rp_analysis": "",
       "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
      },
@@ -508,8 +556,8 @@
   "now": 11.31,
   "pl": 0.0,
   "stake": 0.11,
-  "staked": 0.99,
-  "pending": 9,
+  "staked": 1.1,
+  "pending": 10,
   "settled": 0,
   "wins": 0,
   "places": 0,
