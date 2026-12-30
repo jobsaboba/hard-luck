@@ -1,13 +1,13 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-29T21:03:22+00:00",
+ "generated": "2026-12-30T06:23:50+00:00",
  "counts": {
-  "flagged": 10,
-  "races": 5,
-  "hard_luck": 10,
+  "flagged": 3,
+  "races": 2,
+  "hard_luck": 3,
   "soft_ride": 0,
   "start": 0,
-  "video_reviewed": 0
+  "video_reviewed": 3
  },
  "races": [
   {
@@ -46,7 +46,16 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
-     "video_review": null,
+     "video_review": {
+      "early_position": "midfield",
+      "late_trend": "closing",
+      "pace_change": "quickening",
+      "trouble": "denied_run",
+      "ride_style": "ridden_out",
+      "notes": "Mid-division, waiting for a gap 2f out and not clear run over 1f out; stayed behind a wall of horses until inside final furlong, then kept on for 5th. Jockey/RP reported denied a clear run inside final 1 1/2f \u2014 confirmed on replay, though never in a winning position. Denied a run confirmed.",
+      "confidence": "medium",
+      "reviewed_at": "2026-12-30T06:23:40"
+     },
      "prev_run": {
       "date": "2026-12-12",
       "course": "Newcastle",
@@ -63,270 +72,6 @@
      "stake": 0.11,
      "odds_used": "4/1",
      "odds_dec": 5.0,
-     "odds_source": "Bet365",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
-    },
-    {
-     "number": 11,
-     "name": "Hassaniya",
-     "trainer": "I Jardine",
-     "jockey": "A Mullen",
-     "forecast_price": "20/1",
-     "or": 66,
-     "weight": "8-9",
-     "score": 7.55,
-     "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "pp_places": 3,
-     "flags": [
-      {
-       "kind": "hard_luck",
-       "label": "short of room",
-       "points": 5.0
-      }
-     ],
-     "main_flag": "hard_luck",
-     "hard_luck": true,
-     "soft_ride": false,
-     "start": false,
-     "video_review": null,
-     "prev_run": {
-      "date": "2026-12-02",
-      "course": "Newcastle",
-      "distance": "7F",
-      "position": 7,
-      "field_size": 8,
-      "beaten": "7\u00bc",
-      "sp": "14/1",
-      "comment": "took keen hold, led, headed 2f out, soon weakened",
-      "rp_comment": "Took keen hold, led, headed and weakening when short of room over 1f out",
-      "rp_analysis": "Hassaniya, previously trained in Ireland, didn't really settle in front. [Steffan Edwards]",
-      "race_title": "AWC Season 14 Has Begun Handicap"
-     },
-     "stake": 0.11,
-     "odds_used": "16/1",
-     "odds_dec": 17.0,
-     "odds_source": "Bet365",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
-    },
-    {
-     "number": 3,
-     "name": "Lord Capulet",
-     "trainer": "K A Ryan",
-     "jockey": "K Stott",
-     "forecast_price": "10/1",
-     "or": 80,
-     "weight": "9-9",
-     "score": 4.0,
-     "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "pp_places": 3,
-     "flags": [
-      {
-       "kind": "hard_luck",
-       "label": "denied a run / checked / hampered",
-       "points": 4.5
-      }
-     ],
-     "main_flag": "hard_luck",
-     "hard_luck": true,
-     "soft_ride": false,
-     "start": false,
-     "video_review": null,
-     "prev_run": {
-      "date": "2026-12-02",
-      "course": "Newcastle",
-      "distance": "7F",
-      "position": 9,
-      "field_size": 13,
-      "beaten": "5\u00bc",
-      "sp": "7/1",
-      "comment": "led, ridden over 2f out, edged right and headed over 1f out, weakened inside final furlong",
-      "rp_comment": "Taken down early, led at fast pace, edged left and headed over 1f out, weakened inside final furlong, not clear run towards finish",
-      "rp_analysis": "Lord Capulet, up 5lb for his C&D win in September (today's winner in second), didn't last out in this higher grade having set a good gallop. [Steffan Edwards]",
-      "race_title": "All-Weather Championship Is Back Handicap"
-     },
-     "stake": 0.11,
-     "odds_used": "17/2",
-     "odds_dec": 9.5,
-     "odds_source": "Bet365",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
-    }
-   ]
-  },
-  {
-   "time": "17:55",
-   "meeting": "Newcastle",
-   "title": "ARC AW Horse Of The Month Bonus Handicap",
-   "class": 6,
-   "distance": "7f 14y",
-   "url": "https://www.attheraces.com/racecard/Newcastle/30-December-2026/1755",
-   "runners": 10,
-   "places": 3,
-   "flagged": [
-    {
-     "number": 2,
-     "name": "Electric Avenue",
-     "trainer": "Mrs R Carr",
-     "jockey": "T Eaves",
-     "forecast_price": "14/1",
-     "or": 59,
-     "weight": "9-8",
-     "score": 4.5,
-     "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "pp_places": 3,
-     "flags": [
-      {
-       "kind": "hard_luck",
-       "label": "short of room",
-       "points": 5.0
-      }
-     ],
-     "main_flag": "hard_luck",
-     "hard_luck": true,
-     "soft_ride": false,
-     "start": false,
-     "video_review": null,
-     "prev_run": {
-      "date": "2026-12-16",
-      "course": "Southwell",
-      "distance": "7F",
-      "position": 11,
-      "field_size": 12,
-      "beaten": "13\u00be",
-      "sp": "18/1",
-      "comment": "led, ridden when pressed 2f out, headed and soon beaten when short of room over 1f out, not recover",
-      "rp_comment": "Led, headed over 1f out, soon bit short of room when weakening",
-      "rp_analysis": "",
-      "race_title": "AW Trials Day At Newcastle 13th Feb Handicap"
-     },
-     "stake": 0.11,
-     "odds_used": "12/1",
-     "odds_dec": 13.0,
-     "odds_source": "Bet365",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
-    },
-    {
-     "number": 3,
-     "name": "Battle Borne",
-     "trainer": "H Palmer",
-     "jockey": "K Stott",
-     "forecast_price": "5/1",
-     "or": 56,
-     "weight": "9-5",
-     "score": 4.45,
-     "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "pp_places": 3,
-     "flags": [
-      {
-       "kind": "hard_luck",
-       "label": "stumbled",
-       "points": 3.5
-      }
-     ],
-     "main_flag": "hard_luck",
-     "hard_luck": true,
-     "soft_ride": false,
-     "start": false,
-     "video_review": null,
-     "prev_run": {
-      "date": "2026-10-30",
-      "course": "Dundalk",
-      "distance": "8F",
-      "position": 7,
-      "field_size": 14,
-      "beaten": "7\u00bc",
-      "sp": "14/1",
-      "comment": "rear of mid division, progress into mid division over 2f out, ridden to go 4th over 1f out, soon no extra and weakened from over 150 yards out",
-      "rp_comment": "Midfield, headway over 2f out, soon against far rail, weakened inside final furlong (jockey said saddle slipped)",
-      "rp_analysis": "Battle Borne reportedly endured a slipped saddle.",
-      "race_title": ""
-     },
-     "stake": 0.11,
-     "odds_used": "10/3",
-     "odds_dec": 4.33,
-     "odds_source": "Bet365",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
-    }
-   ]
-  },
-  {
-   "time": "18:25",
-   "meeting": "Newcastle",
-   "title": "ARC AW Bonus Is One Of A Kind Handicap",
-   "class": 5,
-   "distance": "1m 5y",
-   "url": "https://www.attheraces.com/racecard/Newcastle/30-December-2026/1825",
-   "runners": 7,
-   "places": 2,
-   "flagged": [
-    {
-     "number": 5,
-     "name": "Ephron (IRE)",
-     "trainer": "G Tutty",
-     "jockey": "Conor Whiteley",
-     "forecast_price": "9/2",
-     "or": 69,
-     "weight": "9-6",
-     "score": 4.0,
-     "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "pp_places": 2,
-     "flags": [
-      {
-       "kind": "hard_luck",
-       "label": "denied a run / checked / hampered",
-       "points": 4.5
-      }
-     ],
-     "main_flag": "hard_luck",
-     "hard_luck": true,
-     "soft_ride": false,
-     "start": false,
-     "video_review": null,
-     "prev_run": {
-      "date": "2026-12-04",
-      "course": "Newcastle",
-      "distance": "8F",
-      "position": 4,
-      "field_size": 6,
-      "beaten": "2",
-      "sp": "5/1",
-      "comment": "prominent, ridden over 2f out, not clear run over 1f out, weakened towards finish",
-      "rp_comment": "Prominent, ridden over 1f out, kept on final 110yds",
-      "rp_analysis": "Ephron ran respectably but was another who was probably found out by the lack of pace. [Richard Young]",
-      "race_title": "AWC Finals Day At Newcastle 26th March Handicap"
-     },
-     "stake": 0.11,
-     "odds_used": "10/3",
-     "odds_dec": 4.33,
      "odds_source": "Bet365",
      "pp_mult": null,
      "pp_return": null,
@@ -370,7 +115,16 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
-     "video_review": null,
+     "video_review": {
+      "early_position": "midfield",
+      "late_trend": "closing",
+      "pace_change": "quickening",
+      "trouble": "denied_run",
+      "ride_style": "ridden_out",
+      "notes": "Midfield, headway when not clear run 2f out; trapped behind rivals and had to wait for a gap before running on between runners inside final furlong to finish 5th, never nearer. Denied a clear run confirmed on replay.",
+      "confidence": "medium",
+      "reviewed_at": "2026-12-30T06:23:40"
+     },
      "prev_run": {
       "date": "2026-12-16",
       "course": "Southwell",
@@ -387,54 +141,6 @@
      "stake": 0.11,
      "odds_used": "16/1",
      "odds_dec": 17.0,
-     "odds_source": "Bet365",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
-    },
-    {
-     "number": 1,
-     "name": "Mythical Phoenix",
-     "trainer": "Miss J A Camacho",
-     "jockey": "Tom Kiely-Marshall",
-     "forecast_price": "11/2",
-     "or": 75,
-     "weight": "9-9",
-     "score": 5.85,
-     "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "pp_places": 3,
-     "flags": [
-      {
-       "kind": "hard_luck",
-       "label": "short of room",
-       "points": 4.0
-      }
-     ],
-     "main_flag": "hard_luck",
-     "hard_luck": true,
-     "soft_ride": false,
-     "start": false,
-     "video_review": null,
-     "prev_run": {
-      "date": "2026-12-18",
-      "course": "Newcastle",
-      "distance": "6F",
-      "position": 2,
-      "field_size": 7,
-      "beaten": "hd",
-      "sp": "4/1",
-      "comment": "mounted in chute, went to post early, tracked leaders, pushed along 2f out, went second 1f out, pressed leader inside final furlong, stayed on and just denied towards finish",
-      "rp_comment": "Taken down early, dwelt start, prominent early, in touch after 2f, bit short of room when headway over 1f out, pressed winner inside final 110yds, just failed",
-      "rp_analysis": "Mythical Phoenix, up 3lb for his C&D success, came there with a strong challenge but the line came a touch too soon. He continues in good form and should be able to win again.",
-      "race_title": "Make The Move To Midnite Handicap"
-     },
-     "stake": 0.11,
-     "odds_used": "11/2",
-     "odds_dec": 6.5,
      "odds_source": "Bet365",
      "pp_mult": null,
      "pp_return": null,
@@ -466,7 +172,16 @@
      "hard_luck": true,
      "soft_ride": false,
      "start": false,
-     "video_review": null,
+     "video_review": {
+      "early_position": "rear",
+      "late_trend": "strong_finish",
+      "pace_change": "quickening",
+      "trouble": "checked",
+      "ride_style": "ridden_out",
+      "notes": "Fly-jumped start and held up in rear; made headway on the near rail but was bumped/squeezed when short of room under 2f out, then switched/got through and ran on strongly to lead post. Checked/hampered in-running confirmed on replay (won despite it); start issue excluded.",
+      "confidence": "medium",
+      "reviewed_at": "2026-12-30T06:23:40"
+     },
      "prev_run": {
       "date": "2026-12-12",
       "course": "Newcastle",
@@ -489,75 +204,15 @@
      "pnl": null
     }
    ]
-  },
-  {
-   "time": "19:25",
-   "meeting": "Newcastle",
-   "title": "Midnite: Built For 2026 Not 2006 Handicap",
-   "class": 6,
-   "distance": "6f",
-   "url": "https://www.attheraces.com/racecard/Newcastle/30-December-2026/1925",
-   "runners": 14,
-   "places": 3,
-   "flagged": [
-    {
-     "number": 4,
-     "name": "Believe In Lies",
-     "trainer": "D & N Barron",
-     "jockey": "William Pyle",
-     "forecast_price": "20/1",
-     "or": 54,
-     "weight": "9-8",
-     "score": 2.0,
-     "tier": "Strong",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
-     "result_status": "",
-     "pp_places": 3,
-     "flags": [
-      {
-       "kind": "hard_luck",
-       "label": "stumbled",
-       "points": 3.5
-      }
-     ],
-     "main_flag": "hard_luck",
-     "hard_luck": true,
-     "soft_ride": false,
-     "start": false,
-     "video_review": null,
-     "prev_run": {
-      "date": "2026-11-23",
-      "course": "Newcastle",
-      "distance": "6F",
-      "position": 8,
-      "field_size": 13,
-      "beaten": "5\u00bd",
-      "sp": "25/1",
-      "comment": "half reared start, held up towards rear, never involved",
-      "rp_comment": "In rear, some headway over 1f out, weakened inside final furlong",
-      "rp_analysis": "",
-      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
-     },
-     "stake": 0.11,
-     "odds_used": "25/1",
-     "odds_dec": 26.0,
-     "odds_source": "Bet365",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
-    }
-   ]
   }
  ],
  "bank": {
-  "open": 11.31,
-  "now": 11.31,
+  "open": 11.42,
+  "now": 11.42,
   "pl": 0.0,
   "stake": 0.11,
-  "staked": 1.1,
-  "pending": 10,
+  "staked": 0.33,
+  "pending": 3,
   "settled": 0,
   "wins": 0,
   "places": 0,

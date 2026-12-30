@@ -1,13 +1,13 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-29T15:50:03+00:00",
+ "generated": "2026-12-30T06:23:50+00:00",
  "counts": {
-  "flagged": 6,
-  "races": 4,
-  "hard_luck": 6,
+  "flagged": 5,
+  "races": 3,
+  "hard_luck": 5,
   "soft_ride": 0,
   "start": 0,
-  "video_reviewed": 1
+  "video_reviewed": 0
  },
  "races": [
   {
@@ -285,88 +285,19 @@
      "pnl": 0.02
     }
    ]
-  },
-  {
-   "time": "17:30",
-   "meeting": "Southwell",
-   "title": "Midnite A Next Generation Betting App Handicap",
-   "class": 6,
-   "distance": "6f 16y",
-   "url": "https://www.attheraces.com/racecard/Southwell/28-December-2026/1730",
-   "runners": 11,
-   "places": 3,
-   "flagged": [
-    {
-     "number": 9,
-     "name": "Cosmic Bond",
-     "trainer": "D Shaw",
-     "jockey": "Faye McManoman",
-     "forecast_price": "33/1",
-     "or": 53,
-     "weight": "8-11",
-     "score": 6.05,
-     "tier": "Strong",
-     "result_pos": 5,
-     "result_beaten": "\u00bd",
-     "result_sp": "50/1",
-     "result_status": "",
-     "pp_places": 3,
-     "flags": [
-      {
-       "kind": "hard_luck",
-       "label": "denied a run / checked / hampered",
-       "points": 4.5
-      }
-     ],
-     "main_flag": "hard_luck",
-     "hard_luck": true,
-     "soft_ride": false,
-     "start": false,
-     "video_review": {
-      "early_position": "rear",
-      "late_trend": "one_paced",
-      "pace_change": "same",
-      "trouble": "unclear",
-      "ride_style": "ridden_out",
-      "notes": "Held up in rear and never landed a blow; the reported hampering on the inside over 1f out is not clearly confirmed from the replay angle. No late surge \u2014 not a strong hard-luck confirmation.",
-      "confidence": "medium",
-      "reviewed_at": "2026-12-28T12:38:57"
-     },
-     "prev_run": {
-      "date": "2026-12-17",
-      "course": "Chelmsford City",
-      "distance": "6F",
-      "position": 4,
-      "field_size": 6,
-      "beaten": "7",
-      "sp": "66/1",
-      "comment": "in rear, hampered on inside over 1f out, no impression",
-      "rp_comment": "Flyjumped start, in rear in bunched field, steady headway when hampered against far rail over 1f out, never dangerous after",
-      "rp_analysis": "Cosmic Bond is better than the bare facts of this handicap debut suggest, hampered at a crucial stage as he was attempting to make ground. He still looks a bit raw but he should improve. [Richard Young]",
-      "race_title": "ARC All Weather Bonus Handicap"
-     },
-     "stake": 0.11,
-     "odds_used": "28/1",
-     "odds_dec": 29.0,
-     "odds_source": "Bet365",
-     "pp_mult": 0.0,
-     "pp_return": 0.0,
-     "pnl": -0.11
-    }
-   ]
   }
  ],
  "bank": {
   "open": 10.71,
-  "now": 11.67,
-  "pl": 0.96,
+  "now": 11.78,
+  "pl": 1.07,
   "stake": 0.11,
-  "staked": 0.66,
+  "staked": 0.55,
   "pending": 0,
-  "settled": 6,
+  "settled": 5,
   "wins": 0,
   "places": 3,
-  "losses": 3,
+  "losses": 2,
   "start": "2026-12-27",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
