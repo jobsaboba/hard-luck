@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T06:23:50+00:00",
+ "generated": "2026-12-30T17:20:19+00:00",
  "counts": {
   "flagged": 3,
   "races": 2,
@@ -30,9 +30,9 @@
      "weight": "9-11",
      "score": 9.8,
      "tier": "Standout",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
+     "result_pos": 2,
+     "result_beaten": "\u00be",
+     "result_sp": "11/2",
      "result_status": "",
      "pp_places": 3,
      "flags": [
@@ -73,9 +73,9 @@
      "odds_used": "4/1",
      "odds_dec": 5.0,
      "odds_source": "Bet365",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
+     "pp_mult": 1.4857,
+     "pp_return": 0.16,
+     "pnl": 0.05
     }
    ]
   },
@@ -208,14 +208,14 @@
  ],
  "bank": {
   "open": 11.42,
-  "now": 11.42,
-  "pl": 0.0,
+  "now": 11.47,
+  "pl": 0.05,
   "stake": 0.11,
   "staked": 0.33,
-  "pending": 3,
-  "settled": 0,
+  "pending": 2,
+  "settled": 1,
   "wins": 0,
-  "places": 0,
+  "places": 1,
   "losses": 0,
   "start": "2026-12-27",
   "start_amt": 10.0,
