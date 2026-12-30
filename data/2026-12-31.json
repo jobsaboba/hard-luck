@@ -1,0 +1,370 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-30T16:11:42+00:00",
+ "counts": {
+  "flagged": 6,
+  "races": 4,
+  "hard_luck": 6,
+  "soft_ride": 0,
+  "start": 0,
+  "video_reviewed": 0
+ },
+ "races": [
+  {
+   "time": "11:10",
+   "meeting": "Lingfield",
+   "title": "Midnite, Building The Future Of Betting Handicap",
+   "class": 6,
+   "distance": "1m 1y",
+   "url": "https://www.attheraces.com/racecard/Lingfield/31-December-2026/1110",
+   "runners": 12,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 7,
+     "name": "Cephalus",
+     "trainer": "C Banham",
+     "jockey": "Joey Haynes",
+     "forecast_price": "7/1",
+     "or": 60,
+     "weight": "9-7",
+     "score": 10.35,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 3.86
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-14",
+      "course": "Lingfield",
+      "distance": "8F",
+      "position": 8,
+      "field_size": 11,
+      "beaten": "3",
+      "sp": "3/1 F",
+      "comment": "slowly away, in rear, some headway 2f out, no impression until stayed on inside final furlong, never nearer",
+      "rp_comment": "Slowly away, in rear, on outer 2f out, headway approaching final furlong, kept on well final 110yds (jockey said gelding was slowly away)",
+      "rp_analysis": "Cephalus, who'd dropped plenty in the weights, was another in the field hampered by a slow start, but he was also caught wide on the final bend. [David Toft]",
+      "race_title": "AWC Season 14 Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "7/1",
+     "odds_dec": 8.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    },
+    {
+     "number": 3,
+     "name": "Yehudi (IRE)",
+     "trainer": "D M Loughnane",
+     "jockey": "Billy Loughnane",
+     "forecast_price": "4/1",
+     "or": 63,
+     "weight": "9-10",
+     "score": 8.25,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-20",
+      "course": "Lingfield",
+      "distance": "8F",
+      "position": 2,
+      "field_size": 6,
+      "beaten": "nse",
+      "sp": "9/2",
+      "comment": "keen in fifth, shaken up over 2f out, soon switched left for clear run, kept on well and headway inside final furlong, led narrowly towards finish, headed post, just denied",
+      "rp_comment": "Towards rear but in touch, not clear run over 2f out, switched left and headway from over 1f out, ridden and led but pressed inside final 110yds, headed final stride",
+      "rp_analysis": "Yehudi, in a change of headgear, had to wait for a clear run on the turn in but picked up well in the straight and was only denied on the nod. He wasn't at his best at Wolverhampton last time and this was more in line with his form prior.",
+      "race_title": "AWC Trials Day - Lingfield 2nd Jan 2027 Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "4/1",
+     "odds_dec": 5.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    },
+    {
+     "number": 10,
+     "name": "Viviana",
+     "trainer": "C Johnston",
+     "jockey": "Callum Shepherd",
+     "forecast_price": "16/1",
+     "or": 57,
+     "weight": "9-3",
+     "score": 8.0,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-14",
+      "course": "Lingfield",
+      "distance": "8F",
+      "position": 7,
+      "field_size": 12,
+      "beaten": "5\u00be",
+      "sp": "28/1",
+      "comment": "rear of midfield, ridden 2f out, plugged on inside final furlong",
+      "rp_comment": "Midfield, on outer when hampered over 1f out, never dangerous",
+      "rp_analysis": "",
+      "race_title": "AWC Season 14 Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "16/1",
+     "odds_dec": 17.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "12:15",
+   "meeting": "Lingfield",
+   "title": "Midnite A Next Generation Betting App Handicap",
+   "class": 4,
+   "distance": "6f 1y",
+   "url": "https://www.attheraces.com/racecard/Lingfield/31-December-2026/1215",
+   "runners": 6,
+   "places": 2,
+   "flagged": [
+    {
+     "number": 4,
+     "name": "Star Chorus (IRE)",
+     "trainer": "M Murphy",
+     "jockey": "Callum Shepherd",
+     "forecast_price": "8/1",
+     "or": 77,
+     "weight": "9-7",
+     "score": 3.3,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 2,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-17",
+      "course": "Lingfield",
+      "distance": "6F",
+      "position": 5,
+      "field_size": 7,
+      "beaten": "1\u00be",
+      "sp": "15/2",
+      "comment": "hampered start, in rear, shaken up inside final furlong, soon no impression on leaders",
+      "rp_comment": "Bumped start, in rear, waiting for room over 2f out, some headway from over 1f out, not clear run and switched right inside final furlong, not clear run inside final 110yds, eyecatcher (jockey said gelding was squeezed out shortly after start and was repeatedly denied a clear run throughout final furlong)",
+      "rp_analysis": "Star Chorus is back on his winning mark from October, but nothing went right here, hampered leaving the stalls and getting no luck in running in the closing stages. He can be given another chance.",
+      "race_title": "Midnite Ain't Your Grandad's Bookie Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "8/1",
+     "odds_dec": 9.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "meeting": "Lingfield",
+   "title": "ARC All Weather Bonus Is Back Handicap",
+   "class": 4,
+   "distance": "1m 2f",
+   "url": "https://www.attheraces.com/racecard/Lingfield/31-December-2026/1510",
+   "runners": 7,
+   "places": 2,
+   "flagged": [
+    {
+     "number": 1,
+     "name": "Shah (IRE)",
+     "trainer": "A King",
+     "jockey": "S M Levey",
+     "forecast_price": "25/1",
+     "or": 82,
+     "weight": "10-0",
+     "score": 8.25,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 2,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 3.86
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-11-23",
+      "course": "Wolverhampton",
+      "distance": "7F",
+      "position": 10,
+      "field_size": 10,
+      "beaten": "12\u00bc",
+      "sp": "28/1",
+      "comment": "slowly away, towards rear, ridden and outpaced 3f out, never involved",
+      "rp_comment": "Hampered start, held up in rear, no impression",
+      "rp_analysis": "",
+      "race_title": "AWC Trials Day - Lingfield 2nd January 2027 Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "25/1",
+     "odds_dec": 26.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "15:40",
+   "meeting": "Lingfield",
+   "title": "Midnite It's Actually Pretty Good Handicap",
+   "class": 6,
+   "distance": "1m 2f",
+   "url": "https://www.attheraces.com/racecard/Lingfield/31-December-2026/1540",
+   "runners": 13,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 6,
+     "name": "Enough Already",
+     "trainer": "J & S Best",
+     "jockey": "Finley Marsh",
+     "forecast_price": "20/1",
+     "or": 57,
+     "weight": "9-6",
+     "score": 13.0,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "short of room",
+       "points": 2.5
+      },
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 2.25
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-09",
+      "course": "Kmp",
+      "distance": "7F",
+      "position": 7,
+      "field_size": 11,
+      "beaten": "4\u00bc",
+      "sp": "50/1",
+      "comment": "very slowly into stride, well off the pace in rear, strongly ridden and closing when short of room 1f out, kept on final furlong, nearest finish",
+      "rp_comment": "Slowly away, soon detached, good headway over 1f out, not clear run inside final furlong, nudged along and ran on final 110yds, eyecatcher (jockey said gelding was slowly away and very slow intro stride, losing many lengths as a result, and was repeatedly denied a clear run inside final furlong)",
+      "rp_analysis": "Enough Already, soon detached after a slow start, was denied a clear run when making headway in the straight but was keeping on again inside the final furlong. This was only his second run since returning from a layoff for his new stable and he lurks on a good mark. He'll be of interest next time, particularly if moving back up in trip. [Chris Wilson]",
+      "race_title": "Try Unibet's New Improved Acca Boosts Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "20/1",
+     "odds_dec": 21.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  }
+ ],
+ "bank": {
+  "open": 11.42,
+  "now": 11.42,
+  "pl": 0.0,
+  "stake": 0.11,
+  "staked": 0.66,
+  "pending": 6,
+  "settled": 0,
+  "wins": 0,
+  "places": 0,
+  "losses": 0,
+  "start": "2026-12-27",
+  "start_amt": 10.0,
+  "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
+ }
+}
