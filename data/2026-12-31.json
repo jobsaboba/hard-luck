@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-30T19:20:21+00:00",
+ "generated": "2026-12-30T21:03:38+00:00",
  "counts": {
   "flagged": 6,
   "races": 4,
@@ -70,7 +70,7 @@
     },
     {
      "number": 3,
-     "name": "Yehudi (IRE)",
+     "name": "Yehudi",
      "trainer": "D M Loughnane",
      "jockey": "Billy Loughnane",
      "forecast_price": "4/1",
@@ -233,12 +233,12 @@
    "class": 4,
    "distance": "1m 2f",
    "url": "https://www.attheraces.com/racecard/Lingfield/31-December-2026/1510",
-   "runners": 7,
+   "runners": 6,
    "places": 2,
    "flagged": [
     {
      "number": 1,
-     "name": "Shah (IRE)",
+     "name": "Shah",
      "trainer": "A King",
      "jockey": "S M Levey",
      "forecast_price": "25/1",
