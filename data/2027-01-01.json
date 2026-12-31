@@ -1,0 +1,836 @@
+{
+ "date": "2027-01-01",
+ "generated": "2026-12-31T11:33:49+00:00",
+ "counts": {
+  "flagged": 14,
+  "races": 10,
+  "hard_luck": 14,
+  "soft_ride": 0,
+  "start": 0,
+  "video_reviewed": 0
+ },
+ "races": [
+  {
+   "time": "13:44",
+   "meeting": "Newcastle",
+   "title": "Midnite Ain't Your Grandad's Bookie Handicap",
+   "class": 5,
+   "distance": "1m 2f 42y",
+   "url": "https://www.attheraces.com/racecard/Newcastle/01-January-2027/1344",
+   "runners": 7,
+   "places": 2,
+   "flagged": [
+    {
+     "number": 1,
+     "name": "Humble Spark (IRE)",
+     "trainer": "J S Goldie",
+     "jockey": "Lauren Young",
+     "forecast_price": "7/1",
+     "or": 75,
+     "weight": "9-12",
+     "score": 11.5,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 2,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "short of room",
+       "points": 3.16
+      },
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 2.84
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-12",
+      "course": "Newcastle",
+      "distance": "10F",
+      "position": 5,
+      "field_size": 14,
+      "beaten": "5",
+      "sp": "10/3 2F",
+      "comment": "steadied in rear, headway well over 3f out, denied clear run 2f out, pushed along over 1f out and stayed on, never nearer",
+      "rp_comment": "Held up in rear, soon detached, joined main group over 4f out, headway when not clear run and short of room over 2f out, in the clear over 1f out, kept on inside final furlong (jockey said gelding was denied a clear run approximately 1 1/2f out)",
+      "rp_analysis": "Humble Spark, third over C&D a week earlier off 1lb lower, couldn't overcome a wide draw and traffic problems in the straight. He's worth another chance. [David Toft]",
+      "race_title": "Make The Move To Midnite Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "7/1",
+     "odds_dec": 8.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "13:50",
+   "meeting": "Southwell",
+   "title": "ARC All Weather Bonus Fillies' Handicap",
+   "class": 4,
+   "distance": "1m 3f 23y",
+   "url": "https://www.attheraces.com/racecard/Southwell/01-January-2027/1350",
+   "runners": 9,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 3,
+     "name": "Caramay",
+     "trainer": "W Muir & C Grassick",
+     "jockey": "Marco Ghiani",
+     "forecast_price": "12/1",
+     "or": 73,
+     "weight": "9-7",
+     "score": 11.2,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-06-10",
+      "course": "Kmp",
+      "distance": "12F",
+      "position": 4,
+      "field_size": 9,
+      "beaten": "5",
+      "sp": "17/2",
+      "comment": "steadied start, held up towards rear, hung right and not much room over 2f out, soon switched left, headway over 1f out, went fourth inside final furlong, never dangerous",
+      "rp_comment": "Hampered start, towards rear, switched left over 2f out, headway from over 1f out, kept on inside final furlong",
+      "rp_analysis": "Caramay, who stayed on from the back in the straight, continues to run pretty consistently in defeat.",
+      "race_title": "Try Unibet's New Smartview Racecards Fillies' Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "12/1",
+     "odds_dec": 13.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "14:19",
+   "meeting": "Newcastle",
+   "title": "Midnite: Built For 2027 Not 2007 Handicap",
+   "class": 6,
+   "distance": "1m 4f 98y",
+   "url": "https://www.attheraces.com/racecard/Newcastle/01-January-2027/1419",
+   "runners": 12,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 10,
+     "name": "Spirit Of Nature (IRE)",
+     "trainer": "J S Goldie",
+     "jockey": "Lauren Young",
+     "forecast_price": "14/1",
+     "or": 50,
+     "weight": "9-3",
+     "score": 5.75,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-04",
+      "course": "Newcastle",
+      "distance": "10F",
+      "position": 8,
+      "field_size": 14,
+      "beaten": "3\u00bc",
+      "sp": "11/1",
+      "comment": "raced in rear of mid-division, shaken up over 1f out, switched left and ran on inside final furlong, no impression on leaders towards finish",
+      "rp_comment": "Towards rear, some headway when not clear run over 1f out, ran on inside final furlong (jockey said gelding was denied a clear run from over 1f out)",
+      "rp_analysis": "Spirit Of Nature didn't get a totally clear run as he stayed on from the back. He stays further than this so a stronger gallop would have helped.",
+      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "14/1",
+     "odds_dec": 15.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "15:00",
+   "meeting": "Southwell",
+   "title": "AW Trials Day At Newcastle 13th Feb Handicap",
+   "class": 4,
+   "distance": "7f 14y",
+   "url": "https://www.attheraces.com/racecard/Southwell/01-January-2027/1500",
+   "runners": 5,
+   "places": 2,
+   "flagged": [
+    {
+     "number": 2,
+     "name": "Angel Sense",
+     "trainer": "M Botti",
+     "jockey": "L Morris",
+     "forecast_price": "10/1",
+     "or": 80,
+     "weight": "9-8",
+     "score": 5.25,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 2,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-26",
+      "course": "Wolverhampton",
+      "distance": "7F",
+      "position": 5,
+      "field_size": 6,
+      "beaten": "10\u00bc",
+      "sp": "4/1",
+      "comment": "held up in rear, pushed along halfway, waiting for room over 2f, outpaced over 1f out, weakened inside final furlong",
+      "rp_comment": "Towards rear, headway and in touch 2f out, switched right and not clear run and switched left over 1f out, weakened inside final furlong",
+      "rp_analysis": "Angel Sense didn't convince with her stamina on her first try over 7f.",
+      "race_title": "AWC Finals Day - Newcastle 26th March Nursery"
+     },
+     "stake": 0.11,
+     "odds_used": "10/1",
+     "odds_dec": 11.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "15:29",
+   "meeting": "Newcastle",
+   "title": "Midnite It's Actually Pretty Good Handicap",
+   "class": 4,
+   "distance": "5f",
+   "url": "https://www.attheraces.com/racecard/Newcastle/01-January-2027/1529",
+   "runners": 10,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 8,
+     "name": "Wen Moon (IRE)",
+     "trainer": "I Jardine",
+     "jockey": "Greg Fairley",
+     "forecast_price": "10/1",
+     "or": 66,
+     "weight": "8-9",
+     "score": 9.5,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-12",
+      "course": "Newcastle",
+      "distance": "5F",
+      "position": 5,
+      "field_size": 9,
+      "beaten": "1\u00be",
+      "sp": "9/1",
+      "comment": "chased leaders, not much room over 1f out and switched left, stayed on, no impression",
+      "rp_comment": "Took keen hold, soon prominent, not clear run but outpaced over 1f out, soon switched left, rallied inside final furlong",
+      "rp_analysis": "",
+      "race_title": "Midnite Built Different Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "10/1",
+     "odds_dec": 11.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    },
+    {
+     "number": 4,
+     "name": "Little Mi Mi (IRE)",
+     "trainer": "I Jardine",
+     "jockey": "A Mullen",
+     "forecast_price": "20/1",
+     "or": 71,
+     "weight": "9-0",
+     "score": 8.9,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 3.86
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-10-16",
+      "course": "Newcastle",
+      "distance": "5F",
+      "position": 11,
+      "field_size": 11,
+      "beaten": "11\u00bc",
+      "sp": "8/1",
+      "comment": "wore red hood to post, awkward start, refused to settle, front mid-division, pushed along and dropped away well over 1f out",
+      "rp_comment": "Ducked left and hampered soon after start, prominent, weakening when hampered over 1f out (jockey said mare ran too free)",
+      "rp_analysis": "",
+      "race_title": "Northumbria Leisure For Jukeboxes Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "20/1",
+     "odds_dec": 21.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "15:39",
+   "meeting": "Southwell",
+   "title": "Midnite: Built For 2027 Not 2007 Handicap",
+   "class": 2,
+   "distance": "7f 14y",
+   "url": "https://www.attheraces.com/racecard/Southwell/01-January-2027/1539",
+   "runners": 12,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 6,
+     "name": "Yorkshire (IRE)",
+     "trainer": "E Bethell",
+     "jockey": "Jack Callan",
+     "forecast_price": "11/2",
+     "or": 90,
+     "weight": "9-2",
+     "score": 8.85,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-10-29",
+      "course": "Southwell",
+      "distance": "7F",
+      "position": 2,
+      "field_size": 14,
+      "beaten": "shd",
+      "sp": "13/2",
+      "comment": "wore hood and went early to post, midfield, ridden and headway over 2f out, kept on to press leader strongly inside final furlong, just denied",
+      "rp_comment": "Taken down early, in touch, ridden 2f out, soon not clear run briefly, ran on well inside final furlong, just held",
+      "rp_analysis": "Yorkshire has got himself well handicapped and came back to form to enhance a good AW record. He was in front just after the line and his turn shouldn't be far away.",
+      "race_title": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "11/2",
+     "odds_dec": 6.5,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    },
+    {
+     "number": 1,
+     "name": "Montassib",
+     "trainer": "W J Haggas",
+     "jockey": "Cieren Fallon",
+     "forecast_price": "9/2",
+     "or": 104,
+     "weight": "10-2",
+     "score": 7.75,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-11-27",
+      "course": "Southwell",
+      "distance": "6F",
+      "position": 2,
+      "field_size": 8,
+      "beaten": "1\u00bc",
+      "sp": "6/1",
+      "comment": "wore hood to post, towards rear, ridden over 2f out, switched left and headway between horses inside final furlong, kept on but never nearer towards finish",
+      "rp_comment": "Towards rear, not clear run and switched left and headway from over 1f out, kept on inside final furlong",
+      "rp_analysis": "Montassib was waiting for a clear run as the winner was making his move to the front, and by the time he was switched the gap was too big to cut back. He shaped like he'd have gone close with a clear shot.",
+      "race_title": "Midnite Golden Rose Stakes"
+     },
+     "stake": 0.11,
+     "odds_used": "9/2",
+     "odds_dec": 5.5,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "16:10",
+   "meeting": "Southwell",
+   "title": "Midnite A Next Generation Betting App Handicap",
+   "class": 4,
+   "distance": "6f 16y",
+   "url": "https://www.attheraces.com/racecard/Southwell/01-January-2027/1610",
+   "runners": 12,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 11,
+     "name": "Pietro (IRE)",
+     "trainer": "J R Fanshawe",
+     "jockey": "Jonny Peate",
+     "forecast_price": "14/1",
+     "or": 78,
+     "weight": "9-4",
+     "score": 9.7,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "short of room",
+       "points": 3.16
+      },
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 2.84
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-11",
+      "course": "Southwell",
+      "distance": "7F",
+      "position": 6,
+      "field_size": 11,
+      "beaten": "3\u00bc",
+      "sp": "9/1",
+      "comment": "mid-division, ridden over 2f out, not clear run over 110yds out, not recover",
+      "rp_comment": "Midfield, ridden over 1f out, headway when bit short of room approaching final furlong, no extra inside final 110yds",
+      "rp_analysis": "",
+      "race_title": "AWC Season 14 Has Begun Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "14/1",
+     "odds_dec": 15.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    },
+    {
+     "number": 9,
+     "name": "Tip Foster",
+     "trainer": "D & N Barron",
+     "jockey": "C Lee",
+     "forecast_price": "5/1",
+     "or": 78,
+     "weight": "9-4",
+     "score": 3.55,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 2.7
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-10-26",
+      "course": "Southwell",
+      "distance": "6F",
+      "position": 1,
+      "field_size": 8,
+      "beaten": "\u00bd Length",
+      "sp": "11/1",
+      "comment": "chased leaders, pushed along when hampered over 2f out, ridden 2f out, led over 1f out, kept on well inside final furlong, pressed 110yds out, always doing enough",
+      "rp_comment": "Prominent, bumped over 2f out, led narrowly over 1f out, ridden inside final furlong, kept on well (trainer's rep could offer no explanation for the apparent improvement in form other than that it was gelding's first run on the all-weather)",
+      "rp_analysis": "TIP FOSTER presumably failed to cope with heavy ground when well held in his first two handicaps, but he resumed his progress switched to the AW for the first time, overcoming a bump early in the straight. He has the potential to build on this assuming the handicapper doesn't go overboard about the first two pulling clear.",
+      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "5/1",
+     "odds_dec": 6.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "16:30",
+   "meeting": "Newcastle",
+   "title": "Chelmsford Now Included In ARC 1M Bonus Handicap",
+   "class": 6,
+   "distance": "1m 5y",
+   "url": "https://www.attheraces.com/racecard/Newcastle/01-January-2027/1630",
+   "runners": 12,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 8,
+     "name": "Trais Fluors",
+     "trainer": "Miss L A Perratt",
+     "jockey": "Paddy Bradley",
+     "forecast_price": "13/2",
+     "or": 51,
+     "weight": "9-5",
+     "score": 13.0,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "short of room",
+       "points": 2.5
+      },
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 2.25
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-10-16",
+      "course": "Newcastle",
+      "distance": "7F",
+      "position": 3,
+      "field_size": 9,
+      "beaten": "5\u00bc",
+      "sp": "9/1",
+      "comment": "steadied in rear, not clear run and switched right well over 1f out, ran on over 1f out, went modest third final 110yds",
+      "rp_comment": "Slowly away, in rear, short of room 2f out, headway and chased clear leaders inside final furlong, kept on",
+      "rp_analysis": "Trais Fluors fared better than over C&D last time but looks the type who needs things to drop right.",
+      "race_title": "Central Employment & Training Partnership Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "13/2",
+     "odds_dec": 7.5,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "16:45",
+   "meeting": "Southwell",
+   "title": "Make The Move To Midnite Handicap",
+   "class": 2,
+   "distance": "4f 214y",
+   "url": "https://www.attheraces.com/racecard/Southwell/01-January-2027/1645",
+   "runners": 10,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 10,
+     "name": "Elara May",
+     "trainer": "P J McBride",
+     "jockey": "Cieren Fallon",
+     "forecast_price": "10/1",
+     "or": 84,
+     "weight": "8-12",
+     "score": 10.75,
+     "tier": "Standout",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-03",
+      "course": "Chelmsford City",
+      "distance": "5F",
+      "position": 2,
+      "field_size": 5,
+      "beaten": "\u00bd Length",
+      "sp": "3/1 J2F",
+      "comment": "held up in touch in rear, headway when not clear run over 1f out, switched right inside final furlong, went second towards finish, kept on",
+      "rp_comment": "Held up in touch, headway but not clear run briefly 1f out, soon switched right and ridden, ran on well final 110yds, went second final strides",
+      "rp_analysis": "Elara May was briefly denied a clear run entering the final furlong, otherwise she'd likely have given the winner more to think about. She's yet to strike this year but has been running well.",
+      "race_title": "Midnite Built Different Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "10/1",
+     "odds_dec": 11.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    },
+    {
+     "number": 6,
+     "name": "Ancient State (IRE)",
+     "trainer": "Adam Kirby",
+     "jockey": "Shay Farmer",
+     "forecast_price": "9/2",
+     "or": 90,
+     "weight": "9-4",
+     "score": 2.65,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 2.7
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-05",
+      "course": "Newcastle",
+      "distance": "5F",
+      "position": 1,
+      "field_size": 9,
+      "beaten": "1\u00bc",
+      "sp": "5/2 2F",
+      "comment": "hampered start, mid-division, improved over 3f out, went second over 2f out, led well over 1f out and drifted left, ridden 1f out and stayed on well",
+      "rp_comment": "Squeezed out soon after start, towards rear, took keen hold and prominent after 2f, hung left but led and ridden over 1f out, kept on well",
+      "rp_analysis": "ANCIENT STATE did his usual trick of hanging left but he found plenty for pressure once getting to the far rail. This was his fifth win of the year but his progress shows no sign of grinding to a halt.",
+      "race_title": "Make The Move To Midnite Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "9/2",
+     "odds_dec": 5.5,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  },
+  {
+   "time": "17:00",
+   "meeting": "Newcastle",
+   "title": "Midnite A Next Generation Betting App Apprentice Handicap",
+   "class": 6,
+   "distance": "5f",
+   "url": "https://www.attheraces.com/racecard/Newcastle/01-January-2027/1700",
+   "runners": 8,
+   "places": 3,
+   "flagged": [
+    {
+     "number": 7,
+     "name": "Powernap",
+     "trainer": "J Bedi",
+     "jockey": "Jack Nicholls",
+     "forecast_price": "16/1",
+     "or": 48,
+     "weight": "8-11",
+     "score": 1.8,
+     "tier": "Strong",
+     "result_pos": null,
+     "result_beaten": "",
+     "result_sp": "",
+     "result_status": "",
+     "pp_places": 3,
+     "flags": [
+      {
+       "kind": "hard_luck",
+       "label": "denied a run / checked / hampered",
+       "points": 4.5
+      }
+     ],
+     "main_flag": "hard_luck",
+     "hard_luck": true,
+     "soft_ride": false,
+     "start": false,
+     "video_review": null,
+     "prev_run": {
+      "date": "2026-12-14",
+      "course": "Wolverhampton",
+      "distance": "5F",
+      "position": 8,
+      "field_size": 8,
+      "beaten": "8\u00bc",
+      "sp": "13/2",
+      "comment": "early pace, led, headed after 1f, ridden 3f out, weakened quickly over 1f out",
+      "rp_comment": "Pressed leader, checked over 3f out, prominent halfway, weakened over 1f out",
+      "rp_analysis": "",
+      "race_title": "Midnite: Built For 2026 Not 2006 Handicap"
+     },
+     "stake": 0.11,
+     "odds_used": "16/1",
+     "odds_dec": 17.0,
+     "odds_source": "card",
+     "pp_mult": null,
+     "pp_return": null,
+     "pnl": null
+    }
+   ]
+  }
+ ],
+ "bank": {
+  "open": 11.25,
+  "now": 11.25,
+  "pl": 0.0,
+  "stake": 0.11,
+  "staked": 1.54,
+  "pending": 14,
+  "settled": 0,
+  "wins": 0,
+  "places": 0,
+  "losses": 0,
+  "start": "2026-12-27",
+  "start_amt": 10.0,
+  "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
+ }
+}
