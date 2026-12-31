@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T15:20:20+00:00",
+ "generated": "2026-12-31T15:50:19+00:00",
  "counts": {
   "flagged": 6,
   "races": 4,
@@ -306,9 +306,9 @@
      "weight": "9-6",
      "score": 13.0,
      "tier": "Standout",
-     "result_pos": null,
-     "result_beaten": "",
-     "result_sp": "",
+     "result_pos": 5,
+     "result_beaten": "\u00bd",
+     "result_sp": "17/2",
      "result_status": "",
      "pp_places": 3,
      "flags": [
@@ -345,24 +345,24 @@
      "odds_used": "20/1",
      "odds_dec": 21.0,
      "odds_source": "Bet365",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
+     "pp_mult": 0.0,
+     "pp_return": 0.0,
+     "pnl": -0.11
     }
    ]
   }
  ],
  "bank": {
   "open": 11.25,
-  "now": 11.32,
-  "pl": 0.07,
+  "now": 11.21,
+  "pl": -0.04,
   "stake": 0.11,
   "staked": 0.66,
-  "pending": 1,
-  "settled": 5,
+  "pending": 0,
+  "settled": 6,
   "wins": 1,
   "places": 1,
-  "losses": 3,
+  "losses": 4,
   "start": "2026-12-27",
   "start_amt": 10.0,
   "rule": "1% of opening bank per horse \u00b7 Bet365 Position Payout (single stake) \u00b7 2nd ~40% \u00b7 3rd ~20% \u00b7 4th 15%"
