@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01T13:50:19+00:00",
+ "generated": "2027-01-01T14:20:20+00:00",
  "counts": {
   "flagged": 12,
   "races": 9,
@@ -95,9 +95,9 @@
      "weight": "9-7",
      "score": 11.2,
      "tier": "Standout",
-     "result_pos": null,
+     "result_pos": 1,
      "result_beaten": "",
-     "result_sp": "",
+     "result_sp": "6/1",
      "result_status": "",
      "pp_places": 3,
      "flags": [
@@ -129,9 +129,9 @@
      "odds_used": "12/1",
      "odds_dec": 13.0,
      "odds_source": "card",
-     "pp_mult": null,
-     "pp_return": null,
-     "pnl": null
+     "pp_mult": 10.4,
+     "pp_return": 1.14,
+     "pnl": 1.03
     }
    ]
   },
@@ -712,13 +712,13 @@
  ],
  "bank": {
   "open": 11.21,
-  "now": 11.1,
-  "pl": -0.11,
+  "now": 12.13,
+  "pl": 0.92,
   "stake": 0.11,
   "staked": 1.32,
-  "pending": 11,
-  "settled": 1,
-  "wins": 0,
+  "pending": 10,
+  "settled": 2,
+  "wins": 1,
   "places": 0,
   "losses": 1,
   "start": "2026-12-27",
