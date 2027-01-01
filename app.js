@@ -11,7 +11,7 @@
     dateTabs: $("#dateTabs"),
     refresh: $("#refreshBtn"),
   };
-  const state = { index: null, date: null, day: null, filter: "all", loading: false };
+  const state = { index: null, date: null, day: null, viewDay: null, filter: "all", loading: false };
   const BANK_KEY = "hardluck.bankOverrides.v1";
   let bankMem = {};
   const round2 = (v) => Math.round((Number(v) + Number.EPSILON) * 100) / 100;
@@ -75,41 +75,50 @@
     };
     return { ...raw, bank, races, _custom: true };
   }
-  function overallDeltaThrough(dateISO) {
-    const all = loadBankOverrides();
-    let delta = 0;
-    for (const [d, rec] of Object.entries(all)) {
-      if (dateISO && d > dateISO) continue;
-      delta += Number(rec.custom_profit || 0) - Number(rec.base_profit || 0);
-    }
-    return round2(delta);
+  const rawDayCache = new Map();
+  async function fetchDayRaw(d) {
+    if (state.day && state.date === d && state.day.date === d) return state.day;
+    if (rawDayCache.has(d)) return rawDayCache.get(d);
+    try {
+      const raw = await fetchJSON(`data/${d}.json`);
+      rawDayCache.set(d, raw);
+      return raw;
+    } catch (_) { return null; }
   }
-  function effectiveDay(raw, persistMetrics) {
-    if (!raw) return raw;
-    const all = loadBankOverrides();
-    const rec = all[raw.date];
-    const base = raw._custom ? (() => { const { _custom, ...clean } = raw; return clean; })() : raw;
-    if (!rec || !(Number(rec.amount) > 0)) {
-      const baseOverall = round2(Number(base.bank && base.bank.now || 0) - Number(base.bank && base.bank.start_amt || 10));
-      return { ...base, _overall_profit: round2(baseOverall + overallDeltaThrough(base.date)) };
-    }
-    const day = calcCustomDay(base, Number(rec.amount));
-    const baseProfit = round2(Number(base.bank && base.bank.pl || 0));
-    const baseStaked = round2(Number(base.bank && base.bank.staked || 0));
-    const next = {
-      ...rec, date: base.date, amount: round2(rec.amount),
-      base_profit: baseProfit, base_staked: baseStaked,
-      custom_profit: round2(day.bank.pl), custom_staked: round2(day.bank.staked),
-      source: "day",
+  async function buildLedgerView(rawSelected) {
+    if (!rawSelected) return rawSelected;
+    const selDate = rawSelected.date;
+    const allOv = loadBankOverrides();
+    const amountFor = (d) => {
+      const rec = allOv[d];
+      return rec && Number(rec.amount) > 0 ? Number(rec.amount) : null;
     };
-    const metricsChanged = rec.base_profit !== next.base_profit || rec.base_staked !== next.base_staked ||
-      rec.custom_profit !== next.custom_profit || rec.custom_staked !== next.custom_staked;
-    if (persistMetrics && metricsChanged) {
-      saveBankOverrides({ ...all, [base.date]: next });
+    const ovDates = Object.keys(allOv).filter((d) => amountFor(d) !== null).sort();
+    const baseOverallSel = round2(Number(rawSelected.bank && rawSelected.bank.now || 0) - Number(rawSelected.bank && rawSelected.bank.start_amt || 10));
+    if (!ovDates.length || selDate < ovDates[0]) {
+      const base = rawSelected._custom ? (() => { const { _custom, ...clean } = rawSelected; return clean; })() : rawSelected;
+      return { ...base, _overall_profit: baseOverallSel };
     }
-    const baseOverall = round2(Number(base.bank && base.bank.now || 0) - Number(base.bank && base.bank.start_amt || 10));
-    day._overall_profit = round2(baseOverall + overallDeltaThrough(base.date));
-    return day;
+    const firstOv = ovDates[0];
+    const dates = datesAsc().filter((d) => d >= firstOv && d <= selDate);
+    let prevClose = null, deltaProfit = 0, viewSel = null;
+    for (const d of dates) {
+      const raw = d === selDate ? rawSelected : await fetchDayRaw(d);
+      if (!raw) continue;
+      const baseProfit = round2(Number(raw.bank && raw.bank.pl || 0));
+      const own = amountFor(d);
+      const open = own !== null ? own : (prevClose !== null ? prevClose : Number(raw.bank && raw.bank.open || 0));
+      const dayView = calcCustomDay(raw, open);
+      dayView._hasOverride = own !== null;
+      if (own !== null) dayView.bank.custom = true;
+      else if (prevClose !== null) { dayView.bank.custom = false; dayView.bank.rolled = true; }
+      prevClose = round2(dayView.bank.now);
+      deltaProfit = round2(deltaProfit + (Number(dayView.bank.pl) - baseProfit));
+      if (d === selDate) viewSel = dayView;
+    }
+    if (!viewSel) return { ...rawSelected, _overall_profit: baseOverallSel };
+    viewSel._overall_profit = round2(baseOverallSel + deltaProfit);
+    return viewSel;
   }
 
   const esc = (v) =>
@@ -326,7 +335,7 @@
 <section class="bankcard" aria-label="Rolling bank">
   <div class="bank-head">
     <div>
-      <div class="bank-label">${b.custom ? "My bank" : "Bank"} · 1% of opening bank per horse · Bet365 Position Payout</div>
+      <div class="bank-label">${b.custom ? "My bank" : (b.rolled ? "Rolled my bank" : "Bank")} · 1% of opening bank per horse · Bet365 Position Payout</div>
       <div class="bank-amount"><span>${money(b.open)}</span><i>→</i><b>${money(b.now)}</b></div>
     </div>
     <span class="bank-pl ${cls}">${pl >= 0 ? "+" : ""}${money(pl)} ${state.date === todayISO() ? "today" : "day"}</span>
@@ -335,11 +344,13 @@
     <label for="bankInput">Bank for this day £</label>
     <input id="bankInput" type="number" inputmode="decimal" step="0.01" min="0.01" value="${Number(b.open).toFixed(2)}" aria-label="My bank for this day">
     <button type="button" id="bankApply" class="bank-btn">Set</button>
-    ${b.custom ? `<button type="button" id="bankReset" class="bank-btn ghost">App bank</button>` : ""}
+    ${day._hasOverride ? `<button type="button" id="bankReset" class="bank-btn ghost">App bank</button>` : ""}
   </div>
   <div class="bank-note">${b.custom
-    ? "My bank saved on this device for this date — 1% per horse, stakes and PP returns recalculated; overall profit keeps accumulating."
-    : "Using the app bank — enter your own bank to set this day on this device (1% per horse recalculated)."}</div>
+    ? "My bank saved on this device for this date — 1% per horse, stakes and PP returns recalculated; it rolls into the next day."
+    : (b.rolled
+      ? "Rolled forward from your previous custom bank — enter a new bank to reset this day."
+      : "Using the app bank — enter your own bank to set this day on this device (1% per horse recalculated).")}</div>
   <div class="bank-chips">
     ${chip(`1% = <b>${money(b.stake ?? (b.open / 100))}</b> a horse`)}
     ${chip(`single stake · 2nd 40% · 3rd 20%`)}
@@ -389,7 +400,7 @@
   function render() {
     updateNav();
     renderDateTabs();
-    const day = effectiveDay(state.day, true);
+    const day = state.viewDay || state.day;
     if (!day) {
       renderEmptyDate(state.date || todayISO());
       return;
@@ -411,6 +422,7 @@ ${renderContent(day)}`;
   async function selectDate(date) {
     state.date = date;
     state.day = null;
+    state.viewDay = null;
     updateNav();
     renderDateTabs();
     const dates = datesAsc();
@@ -421,6 +433,7 @@ ${renderContent(day)}`;
     els.app.innerHTML = `<div class="loading"><div class="spinner"></div><p>Loading ${esc(shortDate(date))}…</p></div>`;
     try {
       state.day = await fetchJSON(`data/${date}.json`);
+      state.viewDay = await buildLedgerView(state.day);
     } catch (err) {
       els.app.innerHTML = `<div class="empty"><h2>Could not load</h2><p>No data for ${esc(shortDate(date))} yet.</p></div>`;
       return;
@@ -458,7 +471,7 @@ ${renderContent(day)}`;
       const btn = ev.target.closest("[data-date]");
       if (btn) selectDate(btn.getAttribute("data-date"));
     });
-    els.app.addEventListener("click", (ev) => {
+    els.app.addEventListener("click", async (ev) => {
       const bankBtn = ev.target.closest("#bankApply, #bankReset");
       if (bankBtn) {
         if (bankBtn.id === "bankReset") {
@@ -466,6 +479,7 @@ ${renderContent(day)}`;
           delete all[state.date];
           saveBankOverrides(all);
           const y = window.scrollY;
+          state.viewDay = await buildLedgerView(state.day);
           render();
           window.scrollTo(0, y);
           toast("Using app bank for " + state.date);
@@ -480,18 +494,12 @@ ${renderContent(day)}`;
         }
         const raw = state.day;
         if (!raw) return;
-        const day = calcCustomDay(raw, val);
         const all = loadBankOverrides();
-        all[raw.date] = {
-          date: raw.date, amount: round2(val),
-          base_profit: round2(Number(raw.bank && raw.bank.pl || 0)),
-          base_staked: round2(Number(raw.bank && raw.bank.staked || 0)),
-          custom_profit: round2(day.bank.pl),
-          custom_staked: round2(day.bank.staked),
-          source: "day",
-        };
+        all[raw.date] = { date: raw.date, amount: round2(val) };
         saveBankOverrides(all);
+        rawDayCache.set(raw.date, raw);
         const y = window.scrollY;
+        state.viewDay = await buildLedgerView(raw);
         render();
         window.scrollTo(0, y);
         toast("Bank set to " + money(val));
