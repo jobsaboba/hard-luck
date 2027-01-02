@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-01T21:21:30+00:00",
+ "generated": "2027-01-02T09:02:06+00:00",
  "counts": {
   "flagged": 15,
   "races": 9,
@@ -81,7 +81,7 @@
      "result_pos": null,
      "result_beaten": "",
      "result_sp": "",
-     "result_status": "",
+     "result_status": "NR",
      "pp_places": 3,
      "flags": [
       {
@@ -108,7 +108,7 @@
       "rp_analysis": "ANCIENT STATE did his usual trick of hanging left but he found plenty for pressure once getting to the far rail. This was his fifth win of the year but his progress shows no sign of grinding to a halt.",
       "race_title": "Make The Move To Midnite Handicap"
      },
-     "stake": 0.12,
+     "stake": null,
      "odds_used": "5/1",
      "odds_dec": 6.0,
      "odds_source": "card",
@@ -849,8 +849,8 @@
   "now": 11.61,
   "pl": 0.0,
   "stake": 0.12,
-  "staked": 1.8,
-  "pending": 15,
+  "staked": 1.68,
+  "pending": 14,
   "settled": 0,
   "wins": 0,
   "places": 0,
